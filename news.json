@@ -77,6 +77,17 @@
   "p": "제조 현장의 조직문화와 고충처리 채널이 실제로 작동하는지가 타이어 기업의 ESG 평가와 고객사 공급망 점검에서 점점 무게 있게 다뤄질 수 있습니다."
  },
  {
+  "c": "trade",
+  "o": "China summons GM, other U.S. automakers over connected-vehicle security bill",
+  "h": "중국, 커넥티드카 보안법 두고 GM 등 美 완성차 소환…\"필요시 조치\" 경고",
+  "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+  "src": "CNBC",
+  "r": "global",
+  "ts": "2026-12-12T21:46",
+  "s": "중국 상무부가 중국산 커넥티드카를 겨냥한 미국 법안과 관련해 GM 등 미국 완성차 업체들을 소환해 관련 내용을 확인하고, 중국 기업 이익을 지키기 위해 필요하면 조치하겠다고 경고했습니다. 문제의 커넥티드카 보안법(H.R.8730)은 지난 9일 하원을 통과해 중국산 차량과 커넥티드카 기술을 최소 2042년까지 사실상 배제하는 내용이며, 상원에서는 랜드 폴 의원의 신속 처리 저지로 통과 시점이 불투명한 상태입니다.",
+  "p": "관세에서 국가안보·소프트웨어 규제로 번지는 미·중 갈등이 완성차는 물론 부품·타이어 공급망의 지역별 이원화와 현지화 비용을 키우는 대목입니다."
+ },
+ {
   "c": "ev",
   "o": "\"포터·봉고 전기차 5만대 리콜\"…생계형 트럭의 숨은 '운휴 비용'",
   "h": "\"포터·봉고 전기차 5만대 리콜\"…생계형 트럭의 숨은 '운휴 비용'",
@@ -218,17 +229,6 @@
   "ts": "2026-12-12T04:37",
   "s": "Cosmo Tire is expanding its market footprint by targeting specialized commercial and niche off-road tire segments.",
   "p": "Tier-3 and niche tire manufacturers are carving out defensible niches by avoiding direct price wars with global majors."
- },
- {
-  "c": "tire",
-  "o": "Toyo CEO Talks 2027 Priorities",
-  "h": "Toyo CEO Talks 2027 Priorities",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWHA2WEU3c3FobEJGWWxfSDVzNXNWRUlGQ0xIaHk0eUdQV1hqNm1PTmFmdnJ2aUdXRHQzTWN6dnpJUW82NmlyZHRKazBvekJHaFB5RE1YTnBmTm1XOG1wMEhQUGpuenpGRDV2SGptYk9vR2tDbzVhbmI4VkNCZm5kYk1KUDVjdGZGOUFyMGJZNVRocnBLUWc?oc=5",
-  "src": "Modern Tire Dealer",
-  "r": "global",
-  "ts": "2026-12-12T04:27",
-  "s": "Toyo Tire's CEO outlined key strategic priorities for 2027, focusing on profitability over volume and expanded light truck tire capacity.",
-  "p": "Focusing on high-margin SUV and light truck segments remains the core playbook for Japanese tire manufacturers."
  },
  {
   "c": "car",
@@ -405,6 +405,28 @@
   "ts": "2026-12-11T18:00",
   "s": "닛산이 2030년까지 미국 테네시(스머나·데처드)와 미시시피(캔턴) 공장에 총 14억 달러(약 1,500명 고용 창출)를 투자합니다. 스머나 공장에서는 2028년 여름부터 로그 하이브리드(e-POWER)와 인피니티 중형 하이브리드 SUV를 생산하고, 캔턴 공장은 차세대 엑스테라·프론티어 등 프레임 바디 SUV·트럭 5종의 거점으로 육성할 계획입니다.",
   "p": "미국 관세 장벽 앞에서 '팔리는 곳에서 만든다'는 현지화 전략을 하이브리드와 프레임 SUV로 구체화한 사례로, 일본 완성차의 미국 생산 확대는 부품·타이어 공급망에도 순차적으로 영향을 줄 수 있습니다."
+ },
+ {
+  "c": "tire",
+  "o": "Toyo CEO Discusses 2027 Priorities",
+  "h": "토요타이어 USA CEO \"2027년은 안정·일관성\"… 조지아 화이트 공장 2억 달러 현대화·신제품 예고",
+  "url": "https://www.moderntiredealer.com/suppliers/news/55421148/toyo-ceo-discusses-2027-priorities",
+  "src": "Modern Tire Dealer",
+  "r": "global",
+  "ts": "2026-12-11T09:00",
+  "s": "토요타이어 USA의 마이클 그레이버 CEO는 내년 기조로 '안정과 일관성'을 내세우며, 조지아주 화이트 공장에 대한 2억 달러 투자를 단계별로 진행해 생산기술과 트레드 패턴을 현대화하고 있다고 밝혔습니다. 2027년 3분기에는 신형 Open Country 하이웨이-터레인 타이어를, 이어 투어링 버스용 M184 모터코치 타이어를 출시할 계획입니다.",
+  "p": "관세와 수요 둔화로 판가와 물량이 동시에 눌리는 가운데, 미국 현지 공장 현대화와 프리미엄 라인업 확장으로 수익성을 지키려는 일본 타이어 업체의 전형적인 대응입니다."
+ },
+ {
+  "c": "tire",
+  "o": "TBC relaunches, expands National tire brand",
+  "h": "TBC, '내셔널' 타이어 브랜드 리론칭 완료… 커맨도 RT·HLT-C·머드클로 MT 3종 추가",
+  "url": "https://www.tirebusiness.com/wholesale/tb-tbc-expands-national-tire-portfolio/",
+  "src": "Tire Business",
+  "r": "global",
+  "ts": "2026-12-11T04:46",
+  "s": "TBC코프가 내셔널(National) 타이어 포트폴리오의 전면 리론칭을 마무리하고 3개 신규 라인을 추가했습니다. 라이트트럭·SUV용 '커맨도 RT'(16~22인치 31개 사이즈), 도심·교외 배송 밴용 '커맨도 HLT-C'(16인치 3개 사이즈), 머드 지형용 '머드클로 MT'(15~22인치 24개 사이즈)로, 내셔널은 승용·LT/SUV·ST 타이어로 미국 시장의 80%를 커버하며 TBC 도매망을 통해 독점 유통됩니다.",
+  "p": "자체 브랜드(PB) 포트폴리오를 18인치 이상 중심으로 넓히는 흐름은 도매 유통업체가 가격대별 수익성을 지키는 전형적 전략으로, 북미 PB 시장에 물량을 대는 국내 타이어 3사의 공급 구도에도 영향을 줄 수 있습니다."
  },
  {
   "c": "trade",
