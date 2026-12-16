@@ -1,5 +1,27 @@
 [
  {
+  "c": "tire",
+  "o": "Natural rubber: Michelin announces zero-deforestation sourcing worldwide",
+  "h": "미쉐린, 천연고무 '산림벌채 제로' 조달 선언…250만 개 농장 구획 추적",
+  "url": "https://www.michelin.com/en/publications/group/natural-rubber-michelin-announces-zero-deforestation",
+  "src": "Michelin",
+  "r": "global",
+  "ts": "2026-12-16T09:20",
+  "s": "미쉐린이 2015년 약속한 '산림벌채 없는 천연고무' 조달을 전 세계 공급망에서 완료했다고 발표했습니다. 10년간 위성영상과 지리정보로 약 250만 개 고무나무 농장 구획을 매핑하고 약 150만 명의 재배 농가를 추적 시스템에 넣었습니다. 연간 약 75만 톤을 쓰는 천연고무 전량이 EU 산림벌채규정(EUDR) 요건을 충족하며, 규정 적용 대상이 아닌 유럽 외 지역까지 같은 기준을 적용했습니다. 산림벌채 없는 것으로 검증된 비율은 2023년 말 9%, 2024년 말 98%에서 이번에 100%가 됐습니다.",
+  "p": "전 세계 천연고무 생산의 75%가 타이어로 향하는 만큼, 원료 추적성은 완제품 인증과 유럽 수주 조건으로 직결됩니다. 대형 구매자인 미쉐린이 EUDR 기준을 전 세계로 넓히면 공급망 위 농가·가공업체에 요구되는 데이터 수준도 함께 높아질 전망입니다."
+ },
+ {
+  "c": "ev",
+  "o": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+  "h": "GM·포드, 값싼 배터리로 중국 추격…GM LMR 2028년 양산, 포드 CATL 라이선스 LFP",
+  "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+  "src": "뉴욕타임스",
+  "r": "global",
+  "ts": "2026-12-16T09:10",
+  "s": "GM은 미시간 워런 R&D센터에서 니켈·코발트를 줄이고 망간 비중을 높인 리튬-망간-리치(LMR) 배터리를 개발 중입니다. LG에너지솔루션과의 합작사 얼티엄셀즈가 테네시 공장을 개조해 2028년 양산에 들어가 2028년 출시 차량에 탑재할 계획이며, GM은 LFP 대비 에너지밀도가 33% 높으면서 원가는 비슷하다고 설명합니다. 포드는 미시간 마셜 공장에서 CATL과의 기술 라이선스 계약으로 LFP 각형 셀을 생산해, 2027년 4분기 출시 예정인 3만 달러 미만 중형 전기 픽업 '패덤(Fathom)'에 넣습니다. 두 회사 모두 셀 소재와 정제 리튬·흑연 등에서 중국 공급망 의존이 남아 있습니다.",
+  "p": "미국 배터리 생산은 세계의 5% 수준으로 중국(87%)과 격차가 큽니다(벤치마크 미네랄 인텔리전스). 배터리 원가가 EV 가격과 판매량을 좌우하는 국면인 만큼, 화학계 선택은 완성차의 원가 구조와 함께 OE 타이어 수요 회복 시점에도 영향을 줍니다."
+ },
+ {
   "c": "ev",
   "o": "NXP-창안자동차, 양산차에 HW·SW 분리형 배터리 팩 아키텍처 적용",
   "h": "NXP-창안자동차, 양산차에 HW·SW 분리형 배터리 팩 아키텍처 적용",
@@ -200,13 +222,13 @@
  {
   "c": "tire",
   "o": "Tire Industry Project Reports 2021–2025 Gains in Decarbonization, Water Use",
-  "h": "Tire Industry Project Reports 2021–2025 Gains in Decarbonization, Water Use",
+  "h": "타이어산업프로젝트(TIP), 2021~2025 지속가능성 KPI 공개…배출 원단위 29.2% 감축",
   "url": "https://www.tirereview.com/tire-industry-sustainability-tip-kpi-report/",
   "src": "Tire Review",
   "r": "global",
   "ts": "2026-12-16T00:00",
-  "s": "The Tire Industry Project reported progress on decarbonization and water use between 2021 and 2025.",
-  "p": "Sustainability reporting is increasingly tied to OEM sourcing requirements and financing terms."
+  "s": "세계 10대 타이어 제조사가 참여하는 타이어산업프로젝트(TIP)가 'Sustainability Driven: 2021~2025 KPI 보고서'를 냈습니다. 2021년 대비 배출 원단위는 29.2%(전년 대비 4.9%) 줄었고, 재생전력 조달 비중은 60.5%(전년 대비 6.5%p 상승)로 높아졌습니다. 취수량은 2021년 대비 18.4%(전년 대비 5.7%) 감소했고, 물 스트레스 지역에서는 같은 기간 35.2%(전년 대비 10.9%) 줄었습니다. SBTi(과학기반 감축목표) 검증을 받은 회원사 비중은 2024년 80%에서 2025년 90%로 늘었고, 전 회원사가 GPSNR(지속가능 천연고무 글로벌 플랫폼)에 책임 조달 현황을 보고했습니다. 폐타이어(ELT) 툴킷 2.0과 대화형 글로벌 ELT 데이터 맵도 함께 공개됐습니다.",
+  "p": "지속가능성 지표가 완성차 구매 조건과 금융 조달 비용에 연결되면서, KPI 공개는 업계 전체의 원료·에너지 조달 기준을 끌어올리는 역할을 합니다. 회원사 90%가 SBTi 검증 목표를 확보한 만큼 협력사에도 감축 데이터 요구가 이어질 전망입니다."
  },
  {
   "c": "tire",
@@ -409,13 +431,13 @@
  {
   "c": "tire",
   "o": "Dunlop, Pyro and Cabot partner on tyre circularisation",
-  "h": "Dunlop, Pyro and Cabot partner on tyre circularisation",
+  "h": "던롭(스미토모), 태국 폐타이어 순환에 파이로·캐봇과 협력…2027 SUPER GT에 재생 카본블랙 타이어",
   "url": "https://www.tyrepress.com/2026/12/dunlop-pyro-and-cabot-partner-on-tyre-circularisation/",
   "src": "Tyrepress",
   "r": "global",
   "ts": "2026-12-15T01:33",
-  "s": "Dunlop, Pyro and Cabot are partnering on tyre circularisation.",
-  "p": "Recycling tie-ups are becoming a competitive element for tire makers as automakers and regulators press for more circular supply chains."
+  "s": "스미토모고무(던롭)가 태국에서 수거한 폐타이어의 수집·재활용부터 카본블랙 생산, 새 타이어 제조까지를 하나로 잇는 순환 사업을 파이로 에너지(Pyro Energie), 캐봇과 함께 추진합니다. 재생 카본블랙을 적용한 레이싱 타이어를 2027년 SUPER GT GT300 클래스에 도입할 예정입니다.",
+  "p": "폐타이어를 원료로 되돌리는 순환 고리를 실제 레이싱 무대에서 검증하는 사례로, 규제와 완성차 요구가 강해지는 재활용 소재의 성능에 대한 신뢰를 쌓는 데 의미가 있습니다."
  },
  {
   "c": "car",
@@ -871,13 +893,13 @@
  {
   "c": "tire",
   "o": "Tire Discounters Sells Commercial Tire Operations",
-  "h": "Tire Discounters Sells Commercial Tire Operations",
+  "h": "타이어 디스카운터스, 상용 타이어 사업 매각…리테일 성장에 집중",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUJyM19RV3U4WkRLZU93UGc4aHZwVHcxQnNCWmFZTzc5LV9BeVBVN0xwNVdZYlhJc3hxY1Y1SmVpM29mVG1iSGVpZzZCNHNrQ1MxVC1DYnhWTkVSVW5IUEhUdUlxS3FYTjhQaU9vcTczSGpxaEhLRV9jZTZhbm4xQ09aWGsxMlR3T2M3bTBBajRqaXZ6Si1IRkkwNWRocWpOM2pMWVlfRXh1T3NQQWYyWVZJeTA?oc=5",
   "src": "Modern Tire Dealer",
   "r": "global",
   "ts": "2026-12-12T06:50",
-  "s": "Retail giant Tire Discounters has agreed to divest its commercial tire and fleet servicing business to streamline core operations.",
-  "p": "Dealership networks are sharpening their focus on consumer retail and light vehicle maintenance amid rising commercial costs."
+  "s": "미국 대형 타이어 체인 타이어 디스카운터스가 상용(커머셜) 타이어 사업을 사우던 타이어마트와 라이스 타이어에 매각했습니다. 사우던 타이어마트는 여러 브랜드로 운영되던 상용 점포 6곳을, 라이스 타이어는 버지니아 리치먼드 지역의 옛 리트 타이어(Leete Tire) 상용 점포 2곳을 인수했습니다. 회사는 창업 50주년을 맞은 올해 리테일 타이어·자동차 서비스 사업에 자원과 투자를 집중하겠다고 밝혔습니다.",
+  "p": "인수로 키운 상용 사업을 정리하고 리테일에 집중하는 흐름은, 상용 타이어가 규모의 경제와 서비스망이 필요한 영역임을 보여줍니다. 미국 유통망의 사업 재편은 브랜드 공급 구도에도 영향을 줄 수 있습니다."
  },
  {
   "c": "trade",
@@ -1047,13 +1069,13 @@
  {
   "c": "tire",
   "o": "Toyo Tire Cuts 2026 Profit Forecast as North American Tire Volumes Fall",
-  "h": "Toyo Tire Cuts 2026 Profit Forecast as North American Tire Volumes Fall",
+  "h": "토요타이어, 북미 물량 감소로 2026년 실적 전망 하향…9개월 영업이익 14.5%↓",
   "url": "https://www.tirereview.com/toyo-tire-q3-results-2026/",
   "src": "Tire Review",
   "r": "global",
   "ts": "2026-12-11T22:00",
-  "s": "Toyo Tire revised its 2026 annual profit guidance downward, citing softer replacement tire shipment volumes across North America.",
-  "p": "Sluggish consumer demand and high interest rates in North America continue to weigh on mid-tier tire makers' margins."
+  "s": "토요타이어가 2026년 3분기까지 매출 4,438억 엔(전년 대비 1.9% 증가)을 냈지만 영업이익은 616억 엔으로 14.5% 줄었습니다. 매출 비중 71%를 차지하는 북미는 매출이 6.2% 늘었으나 타이어 판매량(유닛)은 5% 감소했고, 북미 영업이익은 35.9% 줄었습니다. 전 세계 타이어 판매량은 9% 감소했으며, 일본 교체용 시장 -26%, 유럽 -38%로 낙폭이 컸습니다. 3분기만 보면 매출 1,596억 엔(5.1%↑), 영업이익 241억 엔(1%↑)으로 개선됐지만, 물량 감소와 관세·생산원가 상승을 반영해 연간 전망을 낮췄습니다.",
+  "p": "매출은 늘고 물량은 줄어드는 구조는 가격과 제품 구성으로 방어하는 중형 메이커의 전형적인 모습입니다. 북미 교체용 수요 둔화가 길어지면 관세 부담과 겹쳐 수익성 회복 시점도 늦춰질 수 있습니다."
  },
  {
   "c": "tire",
