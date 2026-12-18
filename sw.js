@@ -1,5 +1,5 @@
 // 온라인이면 항상 최신 뉴스를 보여주고, 인터넷이 없으면 마지막으로 본 화면을 보여줍니다.
-const CACHE = "atn-v1";
+const CACHE = "atn-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
@@ -14,7 +14,7 @@ self.addEventListener("activate", e => {
 
 self.addEventListener("fetch", e => {
   const r = e.request, u = new URL(r.url);
-  if (r.method !== "GET" || u.origin !== location.origin) return;
+  if (r.method !== "GET" || u.origin !== location.origin || u.pathname.startsWith("/api/")) return;
   const key = u.origin + u.pathname;
   e.respondWith(
     fetch(r).then(res => {
