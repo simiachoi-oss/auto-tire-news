@@ -1,5 +1,126 @@
 [
   {
+    "c": "car",
+    "o": "현대차 2조 중국 공장, 1559억 원에 7번째 매각 공고",
+    "h": "현대차 2조 중국 공장, 1559억 원에 7번째 매각 공고",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSFpCWXJocV9DY3h6Q2lVYkxWMVlMNGVucXZDV2FabDBYWHFtVTJ5V2psSU9YVUlnZF92MWlER3FJVTNFd1Foc2tfbjFNTzZlSmhNYzRnN3hodzFXVm5fM280Y1VjekZyaXdMcW9xbUdOTHg0NTNiNlBwTnJGMGFfRFJ3?oc=5",
+    "src": "글로벌이코노믹",
+    "r": "kr",
+    "ts": "2026-12-20T06:11",
+    "s": "현대자동차가 과거 약 2조 원을 투입했던 중국 충칭 공장의 매각가를 1,559억 원 수준까지 낮춰 일곱 번째 매각 공고를 냈습니다.",
+    "p": "중국 내 가동 중단 자산 정리 지연이 장기화되면서 해외 생산 거점 구조조정 비용 부담이 이어지고 있습니다."
+  },
+  {
+    "c": "car",
+    "o": "‘형님의 굴욕’…현대차, 내수 시장서 기아에 추월 위기",
+    "h": "‘형님의 굴욕’…현대차, 내수 시장서 기아에 추월 위기",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QYWMyUThKZnJWbFZIcjdYU29odDBvUUNjNElocUpHVXlQNllDT0VoUkVDQmlRdWhDdC1rQ1JxU0gxV2xwdXNmXzlkVFgzMXlnUmRpOWtTODh6eVJ0TnBaTkpLTQ?oc=5",
+    "src": "에너지경제신문",
+    "r": "kr",
+    "ts": "2026-12-20T06:00",
+    "s": "올해 국내 자동차 판매 시장에서 기아가 현대차를 바짝 추격하며 내수 1위 자리 역전 가능성이 제기되고 있습니다.",
+    "p": "RV·하이브리드 라인업 경쟁력에 따라 국내 시장 내 브랜드 간 점유율 구도가 빠르게 움직이고 있습니다."
+  },
+  {
+    "c": "car",
+    "o": "기아, 인도 관세당국 꺾었다…82억 추징·25억 벌금·압류 백지화",
+    "h": "기아, 인도 관세당국 꺾었다…82억 추징·25억 벌금·압류 백지화",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01TmtPS25EdDg2LTRpbm00bDZyRlB5bXlsdFdKZ19vMUhkaUpRTmJ5NldGWW56ajlhTjk5dFkyVk1sT0FoMXlqTGkwaUpaNS1hd3piVFpyTHdvOXo3LTllaXgxTTJnUUttWkpB?oc=5",
+    "src": "한국신용신문",
+    "r": "kr",
+    "ts": "2026-12-20T05:55",
+    "s": "기아가 인도 관세당국과의 세율 분쟁에서 승소해 82억 원대 추징금과 25억 원대 벌금, 자산 압류 처분이 모두 취소됐습니다.",
+    "p": "인도 시장 내 세무·관세 리스크를 해소하며 현지 사업 운영의 불확실성을 덜어낸 사례입니다."
+  },
+  {
+    "c": "part",
+    "o": "EU 전기차 보조금 ‘韓·日 부품 배제’ 충돌… 보호무역과 공급망 사이 교착",
+    "h": "EU 전기차 보조금 ‘韓·日 부품 배제’ 충돌… 보호무역과 공급망 사이 교착",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUjFNMGMxRDFCSUpieWZtWmc4dWU0V1E3ekNRX2lNSTkxcjRnQ1d0WmxoMlVSVEEtajVFOUZrVE5JeTZLbHdvckxRRXlpNUd6N1RuaTVSS1htYlZOU2s3QVI4VFh0NW5peS1ZQU1CM09TdTNuZ0NnRlhrUDlpVUlKUkVn?oc=5",
+    "src": "글로벌이코노믹",
+    "r": "kr",
+    "ts": "2026-12-20T05:35",
+    "s": "유럽연합(EU)이 전기차 보조금 및 산업 지원 요건에서 한국·일본산 부품을 역내산으로 인정할지를 두고 회원국 간 입장이 엇갈리며 교착 상태가 이어지고 있습니다.",
+    "p": "유럽 현지 조달 기준이 강화될 경우 국내 부품사의 EU 수출과 현지 투자 판단에 직접적인 변수가 될 수 있습니다."
+  },
+  {
+    "c": "part",
+    "o": "미국, 한서 멕시코 공장 노동 사안 검토 요청…판정은 아직",
+    "h": "미국, 한서 멕시코 공장 노동 사안 검토 요청…판정은 아직",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR01Qa2R0YXJGdUtQSVY4NHRDMTFoeXdtY3U1RGFIb0VhSXBaRDVoMHZnSEdYNUZWR0ZTUk9JMmZfZTRzUDNNbTNNVmFYQi14LTJzWHZJaEpqb2k0NHA4MjBtMk9aM1gwMmtzWXlYNG5PQXNyWU9TMU5Gai1BcFVqM2xR?oc=5",
+    "src": "글로벌이코노믹",
+    "r": "kr",
+    "ts": "2026-12-20T04:45",
+    "s": "미국이 미국·멕시코·캐나다협정(USMCA) 신속대응노동메커니즘(RRM)에 따라 한국계 부품사 멕시코 공장의 노동 사안을 검토 요청했습니다.",
+    "p": "북미 생산 거점 운영 시 관세 혜택 유지와 직결되는 USMCA 노동 규범 준수 관리가 한층 중요해지고 있습니다."
+  },
+  {
+    "c": "part",
+    "o": "EU, 한국산 차부품 역내산 우대에 대중국 정책 공조 조건 검토…21일 재협상",
+    "h": "EU, 한국산 차부품 역내산 우대에 대중국 정책 공조 조건 검토…21일 재협상",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkZWR2dYV09ZVG10Qk9MeUpxWDZrQzhfRHUtb2JLT3dTeVZhWDlKRkRqWGQ0RXFNNnBSX2Y3YTZyTGJPQjJmTGhIUkVrMWZLdVcteW85aUhzTVlCRkZEWGp2WGxENHozTE1DUWtMRDhhU2hDZVZUNUNZNEFER2V4dnhR?oc=5",
+    "src": "글로벌이코노믹",
+    "r": "kr",
+    "ts": "2026-12-20T04:00",
+    "s": "EU가 한국산 자동차 부품에 역내산 우대를 부여하는 조건으로 대중국 통상 정책 공조를 연계하는 방안을 검토하며 21일 재협상에 나섭니다.",
+    "p": "통상 협상이 산업·안보 공조와 맞물리면서 국내 완성차·부품 업계의 공급망 전략 조율이 필요해졌습니다."
+  },
+  {
+    "c": "ev",
+    "o": "中 반고체 양산차 잇단 출시, 국내 3사는 기존 설비·로봇으로 차별화",
+    "h": "中 반고체 양산차 잇단 출시, 국내 3사는 기존 설비·로봇으로 차별화",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0dpbkNDc2l1TXBIZDdsQl8yN3hDZDdaaHBOdFRRNkdLLUxCQ1FMYnJrSTZEUk82S0NBS3o4WEd6QTVudlY3YUdMOE9uaV96V0ZnM1dzU3BQc2VDczdmX1Q5a09id2ExeUtuV24yZm5SVXQ1ZVZGckRSUVZQN21ZRUpB?oc=5",
+    "src": "글로벌이코노믹",
+    "r": "kr",
+    "ts": "2026-12-20T03:30",
+    "s": "중국 배터리·완성차 업계가 반고체 배터리 탑재 양산차를 잇따라 선보이는 가운데, 국내 배터리 3사는 기존 공정 고도화와 로봇용 배터리 등 신규 수요처로 대응하고 있습니다.",
+    "p": "차세대 배터리 상용화 속도전에 맞서 수율 안정과 응용처 다변화가 핵심 과제로 떠오르고 있습니다."
+  },
+  {
+    "c": "car",
+    "o": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
+    "h": "Trump’s 50% Tariff Threat Hangs Over Canada Auto Sector as Deadline Nears",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
+    "src": "Bloomberg",
+    "r": "global",
+    "ts": "2026-12-20T02:00",
+    "s": "A threatened 50% U.S. tariff is casting uncertainty over Canada’s automotive manufacturing sector ahead of a key trade deadline.",
+    "p": "Cross-border North American auto supply chains face heightened risk if tariff negotiations stall."
+  },
+  {
+    "c": "trade",
+    "o": "‘트럼프 관세 영향’ 자동차 수출 1년 전 대비 4.4% 하락",
+    "h": "‘트럼프 관세 영향’ 자동차 수출 1년 전 대비 4.4% 하락",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12QWU1bnJrX2FqM28teTBUajFwTElJcENKYm9RWDl4Yy1nRk9ETWo1TW9EQ094ME1kbHFUWGFTYnJOOUZoMDhmYmNqS1Y2WWp0VHY3Z0VzZ2x1TEEwWnJLZHNZWVJjWU5uVFRjSnY3czZlNURJVWNDQ180SQ?oc=5",
+    "src": "JTBC",
+    "r": "kr",
+    "ts": "2026-12-20T01:32",
+    "s": "미국 관세 여파가 반영되면서 한국의 자동차 수출이 전년 동기 대비 4.4% 감소한 것으로 집계됐습니다.",
+    "p": "대미 수출 관세 부담이 실제 수출 물량과 금액 지표에 영향을 미치기 시작한 모습입니다."
+  },
+  {
+    "c": "car",
+    "o": "현대차, 더 뉴 싼타페에 차세대 하이브리드·플레오스 커넥트 적용",
+    "h": "현대차, 더 뉴 싼타페에 차세대 하이브리드·플레오스 커넥트 적용",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05endUcWNLRnBJS20tblFRMkt3ajZBcl9kTEVabEFQSjRhN0U3Z0NUN200M3A2U1gwVjFjaEhFcmViQ3UwdGRuSEhHWURTQW0tUEFQVmRwX3dzMFhEMFdNa1puTXMwV0FVdTJtMl9JWjFHYW84?oc=5",
+    "src": "오토일렉트로닉스",
+    "r": "kr",
+    "ts": "2026-12-20T01:24",
+    "s": "현대자동차가 더 뉴 싼타페에 차세대 하이브리드 시스템과 신규 인포테인먼트 플랫폼 ‘플레오스 커넥트’를 적용합니다.",
+    "p": "전동화 과도기 속 주력 SUV에 하이브리드 효율과 소프트웨어 중심 차량(SDV) 경험을 결합하는 전략입니다."
+  },
+  {
+    "c": "tire",
+    "o": "뒷바퀴만 마모돼도 ‘위험’…빗길 ‘타이어’ 실험해보니",
+    "h": "뒷바퀴만 마모돼도 ‘위험’…빗길 ‘타이어’ 실험해보니",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qNzNOTk5zZDV5Vk1ZQ3ZJcl9QUXl6U1ZPU293WHRGNUE5YmRwOUIzSDB0MEpxY25UTmFNeTVzbUVkUmI1NkxyU1VjWUtzZ1pUTXg0dA?oc=5",
+    "src": "JTBC",
+    "r": "kr",
+    "ts": "2026-12-20T01:19",
+    "s": "빗길 주행 시 앞바퀴가 정상이더라도 뒷바퀴 타이어만 마모되면 제동거리 증가와 차체 미끄러짐 위험이 크게 높아진다는 실험 결과가 나왔습니다.",
+    "p": "겨울·우천 시 후륜 타이어 마모 점검과 4륜 동시 관리의 중요성이 다시 부각되고 있습니다."
+  },
+  {
     "c": "auto",
     "o": "Volvo Cars, Geely Holding and Geely Auto to form a JV to turn Volvo Car Gent into a multi-brand manufacturing hub",
     "h": "볼보, 벨기에 겐트 공장 지분 75% 지리그룹에 매각…합작 생산 허브 전환",
@@ -9,6 +130,28 @@
     "ts": "2026-12-19T10:25",
     "s": "볼보자동차가 벨기에 겐트 공장 지분 75%(잠정 지분가치 3억 4,300만 유로, 약 3억 6,800만 달러)를 지리홀딩(40%)·지리자동차(35%)에 매각해 볼보 25%가 참여하는 합작법인(JV)을 설립하기로 했습니다. 매각 대금은 지리 기술 기반의 신형 볼륨 모델 개발에 투입되며, 겐트 공장은 2027년 7월부터 멀티 브랜드 유럽 생산 허브로 가동될 예정입니다.",
     "p": "유럽 내 가동률 제고와 투자비 부담 완화를 동시에 노린 볼보·지리 간 생산 거점 재편으로, 유럽 현지 위탁생산·합작 모델이 확대되고 있습니다."
+  },
+  {
+    "c": "tire",
+    "o": "한국타이어, 겨울용 타이어 제동거리 19.35m 차이 확인",
+    "h": "한국타이어, 겨울용 타이어 제동거리 19.35m 차이 확인",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFNSV3JkR0dCQjRDQWJ4cGRnOTZMMkIxamFzbURmLTNHMDhKaGNYM2p2TWM5X2NBUURIdFEwX1RBaUh0NnYxaGYweUNmSWNjZlpSd2F4T0FFTkRXTFVvSG9nLWxkQmVPa0doWFNadmtqT2RNcFB4YnU0YklPRVF2UEFrRmVRVXJqOERZczd3eHJ3eHVuYWc?oc=5",
+    "src": "데일리바이트",
+    "r": "kr",
+    "ts": "2026-12-19T08:01",
+    "s": "한국타이어가 자체 테스트를 통해 빙판·눈길 환경에서 겨울용 타이어와 사계절 타이어 간 제동거리 차이가 최대 19.35m에 달함을 확인했습니다.",
+    "p": "겨울철 교체 수요 시즌을 겨냥해 실증 데이터 기반의 안전성 마케팅이 강화되고 있습니다."
+  },
+  {
+    "c": "car",
+    "o": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+    "h": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXgwZmlaSmhnSktGczk4dl85VTFoOVpaNEFkdU5EV0hDZU04VkdjV3UyeTlNM0MzNVRzMDR3RlJmSDFSMUdNdUNKemZuQjg2ekRPWjFDa2prcFF2ZDY0b3JxWDdKNGtDSEYxUDQwdElPRXBSX1NLYWVOUFI4dXpNaGJzcHg4RFY1dFFrbkxMMUdSaEVqRDNtU2hFeUJEaEstQXVRSDRadEY?oc=5",
+    "src": "Bloomberg",
+    "r": "global",
+    "ts": "2026-12-19T08:00",
+    "s": "Canadian leadership indicated that Ottawa and Washington are close to reaching an agreement on bilateral tariff issues affecting key industries.",
+    "p": "Any U.S.-Canada tariff framework could ease near-term cost and routing pressure for North American vehicle assembly."
   },
   {
     "c": "tire",
@@ -121,6 +264,17 @@
     "p": "글로벌 밸류·중저가 타이어 브랜드들도 겨울용·사계절용 제품 경쟁력 강화를 위해 자체 극한지 테스트 인프라 투자를 늘리고 있습니다."
   },
   {
+    "c": "tire",
+    "o": "Atturo to Focus on Products, Marketing and Dealers",
+    "h": "Atturo to Focus on Products, Marketing and Dealers",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM05ORXFBVWZWRE5yc19vYnlzVmFIM1ZSVDUtM1JpTkxBWmJHQWdCVFc1S3BwenQycDBTVWJwb0pfNkYybTdya0wyZHNhNm50dHhlalZiY0hwOHdVbnF1aF9ZcVdGOUExdXlZNk9yVW1fdTNkWlFPNlpKNFAzOTNxRGlPM3ZkR18zdFRnSUdsQjY3SlBUaUVmd2VGYS0zb09tQ2ozZUMwSlZJQQ?oc=5",
+    "src": "Modern Tire Dealer",
+    "r": "global",
+    "ts": "2026-12-18T23:32",
+    "s": "Atturo Tire outlined its strategy to prioritize new product rollouts, targeted marketing, and closer independent dealer support.",
+    "p": "Value and specialty tire brands are doubling down on dealer partnerships to defend shelf space."
+  },
+  {
     "c": "part",
     "o": "South Korea to introduce tax credits supporting the domestic EV industry",
     "h": "South Korea to introduce tax credits supporting the domestic EV industry",
@@ -152,6 +306,17 @@
     "ts": "2026-12-18T21:00",
     "s": "Hankook Tire is highlighting its Dynapro lineup spanning highway comfort to rugged off-road performance for North American SUV and light-truck drivers.",
     "p": "한국타이어가 북미 고수익 SUV·픽업트럭(LT) 시장에서 다이나프로 라인업으로 RE·OE 점유율 확대를 노리고 있습니다."
+  },
+  {
+    "c": "part",
+    "o": "How can AI speed up vehicle software testing?",
+    "h": "How can AI speed up vehicle software testing?",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWJSWEpqMldzRjZDMmgtN1JXeVRGVWQ1ZDY1bmtLSEpzZzJlSG52TjNwWXNkZ25uSE5jNEd0MTh1a0VpZlRJUlJfUlVkQkhyYjFJWHJsbVFndGNDSG5GOFB5UWNqYWFORFVscVFCR0RsWV96eVA0ekQ2MnZjN3FWbzBGb21iVy00?oc=5",
+    "src": "Just Auto",
+    "r": "global",
+    "ts": "2026-12-18T20:46",
+    "s": "Just Auto examined how automakers and suppliers are deploying AI to automate validation and shorten software-defined vehicle testing cycles.",
+    "p": "AI-assisted verification is emerging as a practical lever to contain rising automotive software development costs."
   },
   {
     "c": "part",
@@ -207,6 +372,17 @@
     "ts": "2026-12-18T16:47",
     "s": "Chinese tire maker Advance Tire has disclosed further details on its planned manufacturing facility in Morocco, aiming to serve European and African markets with lower trade friction.",
     "p": "중국 타이어 업체들이 EU·미국 관세 우회를 위해 모로코 등 북아프리카 생산 거점 확보에 속도를 내고 있습니다."
+  },
+  {
+    "c": "tire",
+    "o": "Manufacturers and retailers meeting challenges of pitching tyres to computer-assisted customers",
+    "h": "Manufacturers and retailers meeting challenges of pitching tyres to computer-assisted customers",
+    "url": "https://www.tyrepress.com/2026/12/manufacturers-and-retailers-meeting-challenges-of-pitching-tyres-to-computer-assisted-customers/",
+    "src": "Tyrepress",
+    "r": "global",
+    "ts": "2026-12-18T16:36",
+    "s": "Tyre manufacturers and retailers are adapting sales pitches as consumers increasingly rely on AI tools and online research before visiting a shop.",
+    "p": "Transparent pricing and clear performance comparisons are becoming essential as buyers arrive pre-informed."
   },
   {
     "c": "trade",
@@ -372,6 +548,17 @@
     "ts": "2026-12-18T02:41",
     "s": "EU가 산업가속화법 논의 과정에서 한국산 자동차 부품을 보조금 우대 대상에서 제외하는 방향으로 선회해 업계에 비상이 걸렸습니다.",
     "p": "유럽산 인정 기준에서 한국산 부품이 빠지면 현지 완성차 납품과 가격 경쟁력에 부담이 커질 수 있습니다."
+  },
+  {
+    "c": "tire",
+    "o": "2026 Innovator in Marketing: Toyo Tire USA",
+    "h": "2026 Innovator in Marketing: Toyo Tire USA",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TQTd5d094VmV3cWJNbE16dHZxT2F3NjlNY3ZZQ2hrZGNCaktlOXVVdkJoclhNaExWZUFWT09uejJma1E3MC1CajRfb0NuYlJTc05oQXZRVGhQTk0tTm5icTNDZlpWQUlpWTZQN1NqYlZHVVBHRDlJenBNRFpSdE0?oc=5",
+    "src": "Tire Business",
+    "r": "global",
+    "ts": "2026-12-18T02:39",
+    "s": "Toyo Tire USA was recognized as a 2026 marketing innovator by Tire Business for its brand-building and dealer-focused campaigns.",
+    "p": "Tire makers are leaning on targeted digital and dealer-linked marketing to stand out in a crowded replacement market."
   },
   {
     "c": "tire",
