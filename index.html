@@ -36,6 +36,12 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.65 "Noto San
 .wrap{max-width:680px;margin:0 auto;padding:28px 16px 64px}
 h1{margin:0;font-size:28px;font-weight:900;letter-spacing:-.02em}
 .lead{margin:4px 0 0;color:var(--sub);font-size:14px}
+.curator{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:6px 0 0;font-size:13.5px;color:var(--sub)}
+.curator strong{color:var(--ink);font-weight:700}
+.social{display:inline-flex;gap:6px}
+.social a{display:inline-flex;align-items:center;gap:3px;border:1px solid var(--line);border-radius:99px;padding:2px 10px;background:var(--card);color:var(--ink);font:500 12.5px/1.7 "Noto Sans KR",sans-serif;text-decoration:none;transition:border-color .15s ease,background .15s ease,color .15s ease}
+.social a:hover{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.social a span{font-size:11px;opacity:.75}
 .tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px;overflow-x:auto;padding:12px 0;margin-top:8px;background:var(--bg)}
 .tabs button{flex:none;border:0;border-radius:99px;padding:7px 14px;background:var(--chip);color:var(--ink);font:500 14px "Noto Sans KR",sans-serif;cursor:pointer}
 .tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
@@ -65,7 +71,8 @@ h1{margin:0;font-size:28px;font-weight:900;letter-spacing:-.02em}
 <body>
 <div class="wrap">
   <h1>Auto & Tire Daily News</h1>
-  <p class="lead">자동차와 타이어 업계 뉴스를 매일 아침 한눈에 · Curated by Alex Choi</p>
+  <p class="lead">자동차와 타이어 업계 뉴스를 매일 아침 한눈에</p>
+  <p class="curator"><span>Curated by <strong>Alex Choi</strong></span><span class="social"><a href="https://www.linkedin.com/in/alex-choi-30459a233" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://www.threads.com/@simiachoi" target="_blank" rel="noopener noreferrer">Threads <span aria-hidden="true">↗</span></a></span></p>
   <div class="stats-bar" id="statsBar" aria-live="polite"></div>
   <nav class="tabs" id="tabs" aria-label="카테고리"></nav>
   <div id="out"><p class="empty">불러오는 중입니다.</p></div>
