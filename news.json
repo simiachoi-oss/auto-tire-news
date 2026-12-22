@@ -1,5 +1,16 @@
 [
   {
+    "c": "part",
+    "o": "LG Electronics expands automotive software collaboration with Google",
+    "h": "LG전자, 구글과 차량용 SW 협력 확대…3D 렌더링·제미나이 앱 통합, CES 2027서 시연",
+    "url": "https://www.prnewswire.com/news-releases/lg-electronics-expands-automotive-software-collaboration-with-google-302972453.html",
+    "src": "LG Electronics",
+    "r": "global",
+    "ts": "2026-12-22T10:00",
+    "s": "LG전자가 구글과의 전략적 협력을 확대해 자사 차량용 플랫폼에 3D 렌더링과 구글 제미나이 앱 기능을 구현·시험 중이라고 밝혔습니다. 안드로이드 오토모티브 OS(AAOS)·AAOS SDV·구글 빌트인 기반 위에 시스템 통합 역량을 더하는 방식으로, CES 2027(1월 6~9일, 라스베이거스)에서 완성차 고객사를 대상으로 결과를 선보일 계획입니다.",
+    "p": "SDV 전환으로 차량용 소프트웨어·서비스 통합 수요가 커지는 가운데, 부품사가 구글 소프트웨어 스택을 완성차 프로그램에 손쉽게 얹어 주는 '시스템 통합자' 역할까지 넓히는 흐름을 보여줍니다."
+  },
+  {
     "c": "car",
     "o": "〔자동차 인사이드〕 현대차·기아, 중국차 공세·EU 보호주의에 해외 생산전략 시험대",
     "h": "〔자동차 인사이드〕 현대차·기아, 중국차 공세·EU 보호주의에 해외 생산전략 시험대",
@@ -75,6 +86,17 @@
     "ts": "2026-12-22T06:45",
     "s": "EU의 '메이드 인 유럽' 협상이 결렬되면서 한국산 자동차 부품과 현대차 튀르키예 공장의 향방에 불확실성이 커졌다는 보도입니다.",
     "p": "역내산 우대 규정이 확정되지 않으면 유럽 수출 비중이 큰 부품사와 현지 생산 거점의 전략 조정이 늦어질 수 있습니다."
+  },
+  {
+    "c": "car",
+    "o": "Stellantis plans U.S. price hikes in January amid rising memory chip costs",
+    "h": "스텔란티스, 1월부터 미국 전 라인업 가격 최소 2% 인상 추진…AI발 메모리 칩 수요가 원인",
+    "url": "https://www.caranddriver.com/news/a74759872/stellantis-price-hike-report/",
+    "src": "Car and Driver",
+    "r": "global",
+    "ts": "2026-12-22T06:30",
+    "s": "스텔란티스가 내년 1월부터 미국 판매 차량 전 라인업의 가격을 최소 2% 인상하는 방안을 추진 중이라고 블룸버그·오토모티브 뉴스가 보도했습니다(회사 공식 확인 전). 회사는 인공지능(AI)과 신차용 메모리 칩 수요 급증이 제조 원가를 밀어 올렸다고 설명하며, 인상 방식은 윈도 스티커 인상·배송비 조정·옵션 패키지 개편 등으로 다양할 수 있습니다.",
+    "p": "AI 데이터센터발 메모리 가격 상승이 완성차 판가로 전이되는 조짐입니다. 재고 과잉으로 북미 공장 9곳을 1분기 가동 중단하는 상황과 겹쳐, 부품 원가 압력과 수요 둔화가 동시에 완성차 수익성을 압박할 수 있습니다."
   },
   {
     "c": "part",
@@ -218,6 +240,17 @@
     "ts": "2026-12-22T01:30",
     "s": "Omni's Radar Tires has established an Arctic proving ground in Ivalo.",
     "p": "Arctic winter testing is where tire brands try to prove cold-weather capability for northern markets."
+  },
+  {
+    "c": "tire",
+    "o": "Goodyear and NIO Bring Intelligent Tire Technology to Assist Drivers in Aquaplaning Conditions",
+    "h": "굿이어, 니오 ET5T에 SightLine 타이어 인텔리전스 적용…수막현상 감지·안정성 제어 지원",
+    "url": "https://news.goodyear.com/2026-12-21-Goodyear-and-NIO-Bring-Intelligent-Tire-Technology-to-Assist-Drivers-in-Aquaplaning-Conditions",
+    "src": "Goodyear",
+    "r": "global",
+    "ts": "2026-12-22T01:30",
+    "s": "굿이어가 NIO Day 2026에서 공개된 신형 니오 ET5T에 타이어 인텔리전스 'SightLine'을 적용해 수막현상(Aquaplaning Detection) 감지 기능을 제공한다고 발표했습니다. 차량의 기존 센서 데이터와 독자 소프트웨어로 노면 물 고임·저그립 상태를 판단해 운전자와 차량에 경고하고, 차량이 차선유지 보조처럼 안정성 제어에 개입할 수 있습니다. ET5T에는 굿이어 UHP 타이어 Eagle F1 Asymmetric 6이 함께 장착됩니다.",
+    "p": "타이어가 별도 부품이 아니라 차량 센서·주행 안전 제어에 데이터를 공급하는 '차량 인텔리전트 센서'로 통합되는 사례입니다. SightLine은 소비자 차량 기준 누적 10억 마일 이상 데이터를 확보한 것으로 소개됐으며, 향후 OE 계약에서 소프트웨어·데이터 역량이 타이어 차별화 포인트로 부각될 수 있습니다."
   },
   {
     "c": "trade",
