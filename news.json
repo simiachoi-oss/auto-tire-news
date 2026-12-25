@@ -178,13 +178,13 @@
   {
     "c": "car",
     "o": "Nissan and Toyota to begin talks on cooperation – reports",
-    "h": "Nissan and Toyota to begin talks on cooperation – reports",
+    "h": "토요타·닛산, 하이브리드 공급 협상 시작…닛케이 \"지분 인수 가능성\", 토요타 \"자본제휴 검토 안 해\"",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmJ5N1FsTzg0TFZFR1IwaEI4S0hIc2FwTjZ6dVpwOVR4UTFvUmdjd0ZBT1liTXhVZFVxQVpoUnRFaVd3LUNOUHhiLVpzbFc2VlZsVUNUZGJkVHlseWR6b3B6MG0wdDc5VTMxV0JDM3FDaGFHVHhEc3AtdUdXZkh1SkFYSEZkUGNBWENDMVFGcDBkZw?oc=5",
     "src": "Just Auto",
     "r": "global",
     "ts": "2026-12-24T20:03",
-    "s": "Nissan and Toyota are reported to be preparing to begin talks on cooperation.",
-    "p": "If cooperation talks proceed, they could signal a new push among Japanese automakers to share costs and technology amid rising EV competition."
+    "s": "닛케이·교도통신·로이터 등은 토요타가 닛산에 하이브리드 시스템(엔진·모터 등 파워트레인) 공급을 제안하고 양사가 협력을 위한 협상을 시작할 예정이라고 12월 23일 보도했습니다. 닛케이는 토요타가 닛산 지분을 인수하는 자본제휴 가능성도 거론했지만, 토요타 대변인은 자본제휴는 고려하고 있지 않다고 밝혔고 로이터가 접촉한 소식통도 토요타가 지분 투자를 검토하지 않는다고 전했습니다. 닛산은 2025년 통합 협상이 결렬된 혼다와도 자본제휴를 포함한 협력을 재논의할 예정이며, 토요타는 이미 마쓰다·스즈키에 하이브리드 시스템을 공급하고 있습니다.",
+    "p": "닛산은 11월 미국에서 하이브리드 Rogue를 투입하고 12월 초 미국 3개 공장에 14억 달러 투자를 발표했지만, 북미 하이브리드 라인업은 토요타·혼다에 뒤져 있습니다. 토요타의 공급 제안이 구체화되면 규모의 경제로 하이브리드 원가를 낮추는 한편, 일본 완성차의 '토요타 진영 대 혼다·닛산 진영' 구도가 흔들릴 수 있습니다."
   },
   {
     "c": "car",
@@ -229,6 +229,17 @@
     "ts": "2026-12-24T18:11",
     "s": "Audi and Cariad have been cleared to test a Level 4 automated driving system in Germany.",
     "p": "Approval to test Level 4 systems on German roads could speed up validation of highly automated driving features that suppliers and tire makers are watching closely."
+  },
+  {
+    "c": "car",
+    "o": "Toyota global sales fall 7.8% in November, 10th straight monthly decline",
+    "h": "토요타, 11월 세계 판매 89만849대…10개월 연속 감소·중국 22%↓",
+    "url": "https://global.toyota/en/company/profile/production-sales-figures/202611.html",
+    "src": "Toyota Motor",
+    "r": "global",
+    "ts": "2026-12-24T14:00",
+    "s": "토요타가 12월 24일 발표한 11월 실적에서 그룹 세계 판매(다이핫사 포함, 4월부터 히노 제외)는 전년 동월 대비 7.8% 감소한 890,849대로 10개월 연속 줄었습니다. 토요타·렉서스 기준 세계 판매는 7.6% 감소한 832,301대로, 중국이 22.0% 감소한 120,610대, 미국이 8.1% 감소한 195,508대, 일본이 10.4% 감소한 116,705대였고 유럽은 6.9% 늘어난 102,328대였습니다. 11월 그룹 생산은 0.2% 감소한 932,408대, 전동화 차량 판매는 12.8% 늘어난 474,815대로 전체의 약 57%를 차지했고 순수전기차는 38,838대였습니다.",
+    "p": "중국에서는 BYD 등 현지 업체의 저가 EV·하이브리드가 점유율을 넓히며 도요타의 하이브리드 강점이 통하지 않고 있고, 미국에서는 판매 영업일 감소도 겹쳤습니다. 전동화 비중이 57%까지 올라선 반면 순수전기차는 38,838대에 그쳐, 하이브리드 중심 믹스가 중국과 전동화 전환 속도에 어디까지 유효할지가 다음 분기 관전점입니다."
   },
   {
     "c": "car",
@@ -310,13 +321,13 @@
   {
     "c": "ev",
     "o": "Tesla delivers first Cybercab to private customer amid US scrutiny",
-    "h": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+    "h": "테슬라, 사이버캡 첫 외부 고객 인도…핸들·페달 없이 스스로 달려왔다",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5",
     "src": "Reuters",
     "r": "global",
     "ts": "2026-12-24T03:11",
-    "s": "Tesla has delivered its first Cybercab to a private customer amid U.S. scrutiny of the program.",
-    "p": "A first private Cybercab delivery is a milestone for Tesla's purpose-built robotaxi, though regulatory and safety scrutiny could still shape how fast such services scale."
+    "s": "테슬라가 12월 23일(현지시간) 미국 텍사스주 오스틴에서 스티어링휠과 페달이 없는 로보택시 '사이버캡'을 첫 외부 고객인 매트 홀름(오스틴 테슬라 오너스 클럽 회장)에게 인도했습니다. 차량은 기가팩토리 텍사스에서 그의 집까지 FSD로 스스로 주행해 왔고, 오스틴 시간 오전 10시 57분경 도착했습니다. 가격은 29,990달러이며 자율주행 구독료 월 299달러가 별도로 필요하고, 운행은 테슬라 로보택시 허용 구역(오스틴·댈러스·마이애미 등)으로 제한됩니다. 핸들이 없어 실내 터치스크린의 가상 조이스틱(시속 1~2마일 저속 이동용, 공도 사용 불가)으로 진입로까지 옮겼습니다.",
+    "p": "테슬라는 9월 오스틴에서 사이버캡 상업 운행을 시작한 뒤 선택된 개인 고객에게 판매를 열었지만, 미 도로교통안전청(NHTSA)은 스티어링휠·브레이크 페달·거울 없이 연방 안전기준 적합성을 인증한 근거를 두고 약 1,000대를 대상으로 조사 중입니다. '소유 가능한 로보택시'라는 새 범주가 실제 수요로 이어질지, 안전 규제가 확대될지가 관전점입니다."
   },
   {
     "c": "part",
