@@ -1,6 +1,61 @@
 [
   {
     "c": "ev",
+    "o": "日 자동차 對中 투자, 반기 만에 역대 최악… EV 쇼크에 무너진 성장 신화",
+    "h": "日 자동차 對中 투자, 반기 만에 역대 최악… EV 쇼크에 무너진 성장 신화",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXZ2MXhqX3preGZaWXhOcDBFbUtDUHk1bEJYdnZPMmtWWWtjMkJrc0V6VFdPNUwyN1dybTRuN3VIOFJ3M0hTaUp1bjYzT0htMUxHYkRkeXVTbG9tbDF4RFVCMXZPR0RDeTBNYkcwT0FHTlladjhsSFo0WEUxUzhodHVn?oc=5",
+    "src": "글로벌이코노믹",
+    "r": "kr",
+    "ts": "2026-12-27T06:05",
+    "s": "올해 상반기 일본 자동차 산업의 대중국 투자가 478억 엔 순유출을 기록하며 반기 기준 역대 최대 폭으로 돌아섰다는 기사입니다. 도요타·혼다·닛산의 판매 급감에 부품사 청산까지 이어지며 EV 전환의 충격이 구조조정으로 번지고 있습니다.",
+    "p": "중국에서의 축소·철수와 현지 플랫폼·수출기지 활용이 동시에 진행되는 만큼, 글로벌 공급망 재편과 전동화 부품·타이어 수요의 향방을 지켜볼 만합니다."
+  },
+  {
+    "c": "car",
+    "o": "현대차, 3년째 모셔널 증자…'공동투자 앱티브' 1.4억달러 회계이익",
+    "h": "현대차, 3년째 모셔널 증자…'공동투자 앱티브' 1.4억달러 회계이익",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuelZqWTZfVnFJZFhKSDNRaDc4M2ctVldTTHRZWktuYi1WdnhES2JqOVpfanlIRjJ5eDNmc1NrUVdEdkVPTjFWdXBXZkhvX3gtdE5OR1ZXVlBwTVNtUm1vQjlHVW5KWWhE0gFsQVVfeXFMT3BNenhnZmRlTjQwTGhyX21TclpHTkFMUGJ3dXE4VDBYcE1GeHFDR3FfLWxFVnRqVFNORXg3UDRORi1sT2JQaE5hcmo2Vk5sUlVtSWp0NDJmZG9Sb0VINzRfMmNmSWdVTWRTOE52?oc=5",
+    "src": "블로터",
+    "r": "kr",
+    "ts": "2026-12-27T06:00",
+    "s": "현대차가 3년째 자율주행 합작법인 모셔널에 증자로 참여했으며, 공동 투자사인 앱티브는 이와 관련해 1억 4,000만 달러의 회계이익을 인식했다는 기사입니다.",
+    "p": "현대차그룹이 모셔널에 대한 출자를 이어가는 가운데, 연속 증자가 그룹 재무 부담과 파트너사 회계 손익에 어떤 영향을 주는지 지켜볼 만합니다."
+  },
+  {
+    "c": "car",
+    "o": "〔자동차 인사이드〕 인도 車시장 542만대 전망…현대차·기아 점유율 희비",
+    "h": "〔자동차 인사이드〕 인도 車시장 542만대 전망…현대차·기아 점유율 희비",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0lJYmJzd1pham0zWnk1QWY4MFJ1bm9VSFNLMGRQMVM2b21BaDh4S0h0T2pTVkFNMUVUR2VtRk1scHBMZk9HRlBuSlJmZlNRUnpLS2d5M1pvOEZDZ3ZpUEJmbDZUTVFNZzZYTVljZGlxUjdmUGJfTXVNYVdLNEtpVFBB?oc=5",
+    "src": "글로벌이코노믹",
+    "r": "kr",
+    "ts": "2026-12-27T05:15",
+    "s": "올해 인도 승용차 시장이 전년 대비 18.3% 증가한 542만대로 처음 500만대를 돌파할 전망인 가운데, 현대차는 점유율 하락이, 기아는 상승세가 예상된다는 기사입니다. 시장 성장은 SUV와 CNG, 전기차가 이끄는 것으로 짚었습니다.",
+    "p": "인도 시장의 SUV·전동화 중심 성장이 현지 생산과 부품·타이어 수요에 기회가 될 수 있지만, 현대차 인도법인의 수익성과 토종 브랜드와의 경쟁이 변수로 꼽힙니다."
+  },
+  {
+    "c": "car",
+    "o": "정부, 민간 자동차 불법·부실 검사소 201곳 합동점검",
+    "h": "정부, 민간 자동차 불법·부실 검사소 201곳 합동점검",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZaV9vOExYZDVwck1SSHctU19PMVlUalJWV2txOV9CMGFHVHYzMEVUNmVhb2dUOTl6blNGdEhpc3dUdkJDd09aempFYnZEZnB2ZU1nUmFkc2dHZUtlcFltY0M3bEVKT3Bkd1JEdQ?oc=5",
+    "src": "교통뉴스",
+    "r": "kr",
+    "ts": "2026-12-27T02:00",
+    "s": "정부가 전국 민간 자동차검사소 201곳을 합동점검해 불법·부실 검사소 22곳을 적발했다는 기사입니다. 검사장비 불량·기준 미달이 9건으로 가장 많았고, 15개 검사소에 업무정지 처분이 내려질 예정입니다.",
+    "p": "자동차 검사 시장의 신뢰 회복을 위한 단속 강화가 부실 검사와 관련한 정비·부품 업계의 영업 관행에 어떤 영향을 줄지 지켜볼 만합니다."
+  },
+  {
+    "c": "car",
+    "o": "Renault Issues Emergency Alpine Model Recall on Engine Fire Risk",
+    "h": "Renault Issues Emergency Alpine Model Recall on Engine Fire Risk",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGJyRnQ5cm81WFNHN2JrMXZwNldVODlVb2oxLUlOSjRhREJRdEstTUJFWkxRMGhRLTQwRVBhXzQ3U3VldnRkQmRzaE41Q3BXanRoSmRidXFlQ2ZZcTgxXzdYenF4LTM5S0RILWE1bFZuaGota2Q2aXJhcThNR19mbDRBV19sRHJyaFhmTk1pNE9LWWowSGJYdU5qVVNEUzY3cmd5WjFUTVBDM0kxZ0hMWlFXb3R4UQ?oc=5",
+    "src": "Bloomberg",
+    "r": "global",
+    "ts": "2026-12-26T22:23",
+    "s": "Renault has issued an emergency recall for its Alpine electric model over an engine fire risk and advised affected owners to stop driving the vehicles.",
+    "p": "A fire-risk recall on an electric Alpine model may draw scrutiny to component quality and recall response, and could weigh on the brand's reputation in Europe and beyond."
+  },
+  {
+    "c": "ev",
     "o": "현대차, 보조금 한 푼 없이 체코 전기차 공장에 1.2조원 투자",
     "h": "현대차, 보조금 한 푼 없이 체코 전기차 공장에 1.2조원 투자",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0YzA5WFZHM0t5Rl9KZUZwUGU1YlRIUm1FbDQwemtTSXpIQlF1ZURleksxVHRnQXRxR1Q3N1NHYTg5WjFHZXY3QkJrWXpQY2RVVmZHdW1ZWDlHVjBFYTRLa08xT0FMZ1F2TnJXcVdENTc?oc=5",
@@ -306,6 +361,17 @@
     "ts": "2026-12-25T00:35",
     "s": "BYD와 체리, 지리 등 중국 업체들이 내수 부진을 뚫고 글로벌 수출 확장을 더욱 강화하고 있다는 소식입니다.",
     "p": "중국 업체들의 수출 확대가 글로벌 시장에서 국내 완성차·타이어 업체와의 점유율 경쟁을 키울 수 있습니다."
+  },
+  {
+    "c": "tire",
+    "o": "Old-School Legacy, New-School Tire Priorities",
+    "h": "Old-School Legacy, New-School Tire Priorities",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0pnLVFQTFRSZUtyLUJXemVHeE9mRzg5LWJkUU53SXJfMDFsdnMtenVBelBnc200d2FuSFBBUUtZQzk0c2FrUVl0RTdEeHN6Q2xzNnB6aVZuUTBYc0owZWNtUm85MzhZU0xZbFNzREUtcDVrUkFKQ0VsdDd1YUozdEM5amdDdy0yZWVZSHltOFFHbjJaa0xPc1o2QjNlX0NxM3I0QXRWc2t4RUJ1OGNkbG4zRy16V29qTHBFOFMxQmc2QWs?oc=5",
+    "src": "Modern Tire Dealer",
+    "r": "global",
+    "ts": "2026-12-24T22:10",
+    "s": "The Modern Tire Dealer Show features Andy and Joe Wurm, owners of Ferguson, Missouri-based Andy Wurm Tire and Wheel Co., on carrying their parents' 50-year-old family dealership forward. They discuss consolidating into a 37,000-square-foot store, adding wholesale and e-commerce, and bringing in a general manager as they step back.",
+    "p": "Family-run tire dealerships weighing succession and consolidation may find the Wurms' blend of service-focused tradition and new sales channels worth watching as the aftermarket evolves."
   },
   {
     "c": "ev",
@@ -3408,203 +3474,5 @@
     "ts": "2026-12-13T20:00",
     "s": "전기차 배터리 공급망에서 중국의 우위가 이어지는 가운데 북미가 이를 따라잡을 수 있는지 짚은 기사입니다.",
     "p": "배터리 공급망의 지역 편중은 완성차의 원가와 현지 조달 요건 대응에 계속 부담이 될 수 있습니다."
-  },
-  {
-    "c": "trade",
-    "o": "EU 의회 '유럽산' 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통",
-    "h": "EU 의회 '유럽산' 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5",
-    "src": "글로벌이코노믹",
-    "r": "kr",
-    "ts": "2026-12-13T06:08",
-    "s": "EU 의회가 산업가속화법(IAA) 수정안에서 한국·일본산 비배터리 부품을 '유럽산' 원산지 기준에 합산하고 영국산 완성차도 인정하는 잠정 합의를 이뤘습니다. 체코 현대차와 슬로바키아 기아 등 현지 공장의 보조금 배제 우려는 한풀 꺾였지만, 16일 EU 회원국 이사회의 재합의가 남아 있습니다.",
-    "p": "역내 생산·원산지 요건이 보조금 조건과 직결되면서, 유럽에 생산 거점을 둔 완성차와 부품사의 현지 조달 구성이 관세 대응의 핵심 변수로 떠오르고 있습니다."
-  },
-  {
-    "c": "ev",
-    "o": "中 비야디 경형 전기차 '라코', 日 공략 고전… 목표치 4분의 1 수준 그쳐",
-    "h": "中 비야디 경형 전기차 '라코', 日 공략 고전… 목표치 4분의 1 수준 그쳐",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjlaSUJGdzdCZllkaktMNmllY3AwSy1fcEw0NFVjcnNNN3ZMRzhKS0pscTVjZlI5emN1MlRiN0JScXFieG9fU2QtSGVoaFREUGtSOVlkU2o2SGp3S3JjSXFUMDNXYzRMMmZ2VlRiOEVpNEl2YW4yaGlWdENOSGlOa2ZR?oc=5",
-    "src": "글로벌이코노믹",
-    "r": "kr",
-    "ts": "2026-12-13T05:35",
-    "s": "BYD가 일본 전용으로 개발한 경형 전기차 '라코'의 누적 주문이 11월 말 기준 2,476대로, 연내 1만 대 목표의 4분의 1 수준에 그쳤습니다. 공식 딜러십이 62곳에 머문 데다 스즈키 'e 스카이' 등 현지 경쟁 모델에 밀린 점이 발목을 잡은 것으로 전해졌습니다.",
-    "p": "가격·보조금·판매망이라는 전통적 경쟁력이 전기차에서도 그대로 작동한다는 사례로, 유통과 서비스 기반 없이 전동화만으로는 점유율을 넓히기 어렵다는 점을 보여줍니다."
-  },
-  {
-    "c": "ev",
-    "o": "캐나다 | 중국 전기차가 몰려온다… 첫 모델은 SUV E5",
-    "h": "캐나다 | 중국 전기차가 몰려온다… 첫 모델은 SUV E5",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OdkF2QzhxU1dZT2NtNDhISWlsQXJWRXRhY3M5VlU4bk0tNUEzZ01Od0tXa3lndVJ3dnMzMHdJU294QVI0ZkNqNklSbWJudHJzUkczWTZkejN1T1Jfb2VKZ2hzR1Q0UDBOS3hDamRNRUJvdUV1WGhB?oc=5",
-    "src": "밴쿠버 중앙일보",
-    "r": "kr",
-    "ts": "2026-12-13T04:52",
-    "s": "캐나다 시장에 중국산 전기차가 본격적으로 들어오기 시작했으며, 첫 모델로 SUV E5가 소개됐습니다.",
-    "p": "북미 시장의 중국산 전기차 유입은 현지 완성차의 가격 경쟁과 부품 조달, 관세 정책 논의에 새로운 변수로 작용할 수 있습니다."
-  },
-  {
-    "c": "trade",
-    "o": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
-    "h": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5",
-    "src": "Reuters",
-    "r": "global",
-    "ts": "2026-12-13T04:43",
-    "s": "A US-Mexico trade agreement at the G20 looks unlikely as Washington steps up tariff pressure.",
-    "p": "Continued tariff pressure on North American trade keeps sourcing and cross-border production planning uncertain for vehicle and parts makers."
-  },
-  {
-    "c": "tire",
-    "o": "Pirelli Brings Cyber Tyre to U.S., Plans Georgia Production",
-    "h": "피렐리, '사이버 타이어' 미국 상륙…조지아 로마 공장에서 생산 확대",
-    "url": "https://www.tirereview.com/pirelli-cyber-tyre-us-georgia-expansion/",
-    "src": "Tire Review",
-    "r": "global",
-    "ts": "2026-12-13T02:00",
-    "s": "피렐리가 F1 라스베이거스 그랑프리 기간에 미국에서 '사이버 타이어' 기술을 처음 선보이며 ABS·트랙션 컨트롤과 실시간으로 연동되는 모습을 시연했습니다. 2027년부터 조지아주 로마 공장에서 사이버 타이어를 생산하고, 2033년까지 연간 승용차 타이어 생산능력을 약 600만 본으로 늘려 약 1,000개의 일자리를 창출할 계획입니다(9월 발표한 약 12억 달러 규모 미국 투자 계획의 일환). 파가니 유토피아 로드스터가 이 기술을 기본 장착한 첫 양산차입니다.",
-    "p": "타이어가 차량 안전 시스템에 데이터를 공급하는 구조는 경쟁 축이 컴파운드·트레드에서 내장 전자·SW 통합으로 옮겨간다는 뜻으로, 프리미엄 브랜드에 새로운 가치 영역이 열릴 수 있습니다."
-  },
-  {
-    "c": "tire",
-    "o": "인권경영 인증 두 달 만에 직원 사망…금호타이어 ESG 경영 실효성 논란",
-    "h": "인권경영 인증 두 달 만에 직원 사망…금호타이어 ESG 경영 실효성 논란",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BRHk0cmw4ekNIZmxEZ2dyMUZfNi1ZcHc0WjV3TmppSzg4dE1McGk0dTB6Y09ub00yal81bVUwaVRxczBzVmdtLTR5TFdsdXJvZTNUcTROaFY5Rllha3dVUGF1Q1JxOFV1?oc=5",
-    "src": "녹색경제신문",
-    "r": "kr",
-    "ts": "2026-12-13T00:52",
-    "s": "금호타이어가 지난 10월 인권경영시스템 인증을 받은 지 두 달 만에 직원 사망과 직장 내 괴롭힘 의혹에 휩싸이며 ESG 경영의 실효성 논란이 일고 있습니다. 회사는 해당 팀장에 대한 공식 신고가 없었다는 입장이지만, 자체 고충처리 규정의 접수 요건은 '신고 및 인지'라는 지적이 나옵니다.",
-    "p": "인권·조직문화 지표가 글로벌 완성차 고객의 공급망 실사와 ESG 평가에 반영되는 만큼, 인증 취득보다 상시 모니터링 체계가 시험대에 오를 수 있습니다."
-  },
-  {
-    "c": "tire",
-    "o": "인사평가 캐묻고 \"배신자들\"...금호타이어 \"조사 협조할 것\"",
-    "h": "인사평가 캐묻고 \"배신자들\"...금호타이어 \"조사 협조할 것\"",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiRE02V0FhUUhnOU9oaTJtM1lzdExyaXRXQ1RqUGoyV2lNX1lMV3RUQWVYMlM4eUlKMVAxZVk2ZDNRUFQzZFJpa0JJaEt5YkI0cHhVdk04QnFja1lRZkFya3RaRlFKY1JKdHJKMldhVmhWeUlMaUE?oc=5",
-    "src": "YTN",
-    "r": "kr",
-    "ts": "2026-12-12T22:23",
-    "s": "올해 1월 입사한 30대 직원이 회사에서 쓰러진 뒤 숨진 사건과 관련해, 유족은 팀장이 상향 인사평가 결과를 문제 삼아 \"배신자들\"이라 힐난하고 인격을 모독하는 폭언을 했다고 증언했습니다. 금호타이어는 깊은 애도를 표하며 관계기관 조사에 협조하겠다고 밝혔습니다.",
-    "p": "제조 현장의 조직문화와 고충처리 채널이 실제로 작동하는지가 타이어 기업의 ESG 평가와 고객사 공급망 점검에서 점점 무게 있게 다뤄질 수 있습니다."
-  },
-  {
-    "c": "trade",
-    "o": "China summons GM, other U.S. automakers over connected-vehicle security bill",
-    "h": "중국, 커넥티드카 보안법 두고 GM 등 美 완성차 소환…\"필요시 조치\" 경고",
-    "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
-    "src": "CNBC",
-    "r": "global",
-    "ts": "2026-12-12T21:46",
-    "s": "중국 상무부가 중국산 커넥티드카를 겨냥한 미국 법안과 관련해 GM 등 미국 완성차 업체들을 소환해 관련 내용을 확인하고, 중국 기업 이익을 지키기 위해 필요하면 조치하겠다고 경고했습니다. 문제의 커넥티드카 보안법(H.R.8730)은 지난 9일 하원을 통과해 중국산 차량과 커넥티드카 기술을 최소 2042년까지 사실상 배제하는 내용이며, 상원에서는 랜드 폴 의원의 신속 처리 저지로 통과 시점이 불투명한 상태입니다.",
-    "p": "관세에서 국가안보·소프트웨어 규제로 번지는 미·중 갈등이 완성차는 물론 부품·타이어 공급망의 지역별 이원화와 현지화 비용을 키우는 대목입니다."
-  },
-  {
-    "c": "ev",
-    "o": "\"포터·봉고 전기차 5만대 리콜\"…생계형 트럭의 숨은 '운휴 비용'",
-    "h": "\"포터·봉고 전기차 5만대 리콜\"…생계형 트럭의 숨은 '운휴 비용'",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMSnpyYTRRazBmY0ljbW9kYXZKQk1BU093U2dLaDJsTVV6alcxaXNrdEpZMFpWcGVlNTVNdl9XVmhod1pBZ29Gamx4S1NrRFhLMWx6clFUMWJkOUxfRGZDMm9OVEItSm45Znc?oc=5",
-    "src": "지피코리아",
-    "r": "kr",
-    "ts": "2026-12-12T08:26",
-    "s": "현대차와 기아가 1톤 소형 전기 트럭인 포터 EV 및 봉고 EV 약 5만 대에 대해 자발적 리콜을 진행합니다.",
-    "p": "상용 소형 트럭의 전동화는 환경 개선 효과가 크지만, 배터리 및 충전계통 안정성 확보가 상용차의 최대 과제입니다."
-  },
-  {
-    "c": "trade",
-    "o": "US opens tariff probes into imported batteries, storage systems",
-    "h": "US opens tariff probes into imported batteries, storage systems",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUJWRE5kYThhdzY2YmpwY09pTVZrdzAxejN3V20xVHl3NkdvdW5NcjE5Z09uUVR1UkJCaUMxUkZQMlNVTU5Va2N4QldEYWI4bzhGVHBrbnNuWnQzQjJ0ZHJPMXJOdHF2d2h0cDIyZXdRamxWblpyNkotUW5RZF9wNXNLNndUMUpGUFZrbGFmNndYV3hrRmc0NTBqaU92ZjFTM0pDZW96UGpYZlE?oc=5",
-    "src": "Reuters",
-    "r": "global",
-    "ts": "2026-12-12T08:09",
-    "s": "The US Department of Commerce has initiated formal anti-dumping and countervailing duty investigations into imported energy storage and battery packs.",
-    "p": "Trade remedy actions targeting clean tech imports pose new supply chain hurdles for international battery ventures."
-  },
-  {
-    "c": "car",
-    "o": "伊 명차 마세라티도 中 기술 수혈…판매 급감에 꺼낸 ‘생존 전략’",
-    "h": "伊 명차 마세라티도 中 기술 수혈…판매 급감에 꺼낸 ‘생존 전략’",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aQVJMdDViczRLZ3dHWnlqczRRNDdFdUVISHI4aUhIZkhnZlg2ZUdqS3FtTzUwdy1zRHhEOG5OM3VKU0plZnY4WHlMVDNuLWItbGkxdllOMGRWdDkzZnEzX0lYeWI?oc=5",
-    "src": "서울경제TV",
-    "r": "kr",
-    "ts": "2026-12-12T08:00",
-    "s": "이탈리아 마세라티가 판매 부진을 타개하기 위해 중국 현지 전기차·인포테인먼트 기술을 도입하는 생존 전략을 추진합니다.",
-    "p": "유럽 프리미엄 완성차 브랜드조차 전동화 및 스마트카 기술 경쟁력 확보를 위해 중국 협력을 택하는 추세입니다."
-  },
-  {
-    "c": "tire",
-    "o": "Audi A6 allroad to Feature Kumho Ecsta Sport Tires",
-    "h": "Audi A6 allroad to Feature Kumho Ecsta Sport Tires",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcTU5NUY1T3dzc2o3RXgwbW5fekM2VjBjZkxidm9JSWJNNnZNLWpPaVBWc0lKNGVXUVF3eFZCWEZIbE9Gcm1xU0sySXdmbU9sWkJ5YXBBelpoZlo3RnZDdUNUeTllYmtHS00wWm1hOE9XQTB4M3Rvd1pCOVpEUzZWbW41aFQyNnpmVEtIYnhWTExqS2c2OWVWcjU5d2NBS081b05MVmo2MlNQZXc?oc=5",
-    "src": "Modern Tire Dealer",
-    "r": "global",
-    "ts": "2026-12-12T07:55",
-    "s": "Kumho Tire's Ecsta Sport tires have been selected as original equipment for the new Audi A6 allroad.",
-    "p": "Securing OE supply for Audi's premium allroad lineup reinforces Kumho's global brand equity in high-performance fitments."
-  },
-  {
-    "c": "part",
-    "o": "미국, 한국에 '표적 관세' 칼 빼나…중국산 부품까지 문제 삼았다",
-    "h": "미국, 한국에 '표적 관세' 칼 빼나…중국산 부품까지 문제 삼았다",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0T0wyb2xRZEpPbHdOOXQ2cC1MTVV5LTExTmN1WFotemV6TnFocUFCUzVsbzdpZ05wc1dxN0l3SHcyMXBXRkNXZG1vZkRKUHczYXhEb0h1UG81Uk04QnhtRVRmQdIBZ0FVX3lxTE9MdThTblZiVlRiYmtEMzFzdXBnZzVuVkh3YTY0MXdRN0dZXzdBcWplQm1uUkIwZXRJRFM2SVNPTUl4dlh1dWxKR2xEY1E0OHdjdjQ0QnQ2ZU1iWVJIZHlwTVd4UFRWR1U?oc=5",
-    "src": "ABC뉴스",
-    "r": "kr",
-    "ts": "2026-12-12T07:47",
-    "s": "미국 정부가 한국산 완성차 및 부품에 사용된 중국산 원자재와 부품 공급망에 대한 검증을 대폭 강화하고 있습니다.",
-    "p": "부품 원산지 추적성과 공급망 다변화 능력이 향후 대미 수출 규제 대응의 성패를 가를 핵심 변수입니다."
-  },
-  {
-    "c": "tire",
-    "o": "한국타이어, 타이어 활용 피트니스 레이스 ‘스키드 레이스’ 후원…2030세대와 소통 확대",
-    "h": "한국타이어, 타이어 활용 피트니스 레이스 ‘스키드 레이스’ 후원…2030세대와 소통 확대",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUENiOG9GMDRxTE1GR1dWSU1IVVJfYkc5RTY0akZIaTF5bm80bU56MFhTMHp0VXAxN281M1hLNHhFcDA3Z0lWV3BGV3JmWXBZeWp4Z19WOVQxT215UkQxaVkxMmdGM2FENDh5cw?oc=5",
-    "src": "나눔경제뉴스",
-    "r": "kr",
-    "ts": "2026-12-12T07:46",
-    "s": "한국타이어가 성수동에서 열린 피트니스 레이스 '스키드 레이스'를 후원하며 브랜드 인지도를 넓혔습니다.",
-    "p": "타이어 브랜드가 모터스포츠를 넘어 2030 세대의 라이프스타일 및 피트니스 마케팅으로 영역을 확장하고 있습니다."
-  },
-  {
-    "c": "ev",
-    "o": "i3 – now BMW rules in EVs as well as IC sedans",
-    "h": "i3 – now BMW rules in EVs as well as IC sedans",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FWlM1QmtnV0NPZWM5SE9GVVJiVkhWVUdzVUhyTHJpbDFEdjNidnFoZS1wOUF0Tk5aTHBSMWdzOEJMYUdiQ3dtWjJsbnNjaWd1eVZHbg?oc=5",
-    "src": "Just Auto",
-    "r": "global",
-    "ts": "2026-12-12T07:22",
-    "s": "BMW's all-electric i3 sedan continues to gain strong market traction, competing effectively across premium EV segments.",
-    "p": "Flexible multi-powertrain platforms allow legacy premium makers to defend sedan market share during the EV transition."
-  },
-  {
-    "c": "car",
-    "o": "Stellantis Deal Envisions Canada Assembling European EVs, Minister Says",
-    "h": "Stellantis Deal Envisions Canada Assembling European EVs, Minister Says",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3p0U3Y5d1h0dE90ZVZrVl9fdDNSa3hrQ25HcTZLUmJpcThUTlF2Wm1xQWRCTmNYOWhkMDJxSldSU0U1T0llMWNSRV9HYUdGNkFhcnF0Mm1POTY5Y2dsWDJFdV9rS3Y1U01LSXQxSktKTlpNMThTZE5RcjM4TFFQeUtMbUhEZVI0Zmdjd19Hb2hWNVNpVEhhVmF4dW5pR0NJVFlPaVUySFQ1N1dNZHBacmJnd01ZTFZpR21F?oc=5",
-    "src": "Bloomberg",
-    "r": "global",
-    "ts": "2026-12-12T07:14",
-    "s": "A new agreement between Canada and Stellantis outlines plans for Canadian plants to assemble European-designed electric vehicles.",
-    "p": "North American manufacturing subsidies are driving multinational automakers to reconfigure global vehicle assembly footprints."
-  },
-  {
-    "c": "car",
-    "o": "관세 폭탄·자국 우선주의까지…손 놓은 정부 속 현대차 전략 '대해부'",
-    "h": "관세 폭탄·자국 우선주의까지…손 놓은 정부 속 현대차 전략 '대해부'",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41Q1NHQ1ZHZHFaVmo5Wmpsc2RPU1oyRUZKLUlDMkZveUFiVFVaU3JrNHhFN1kwa3VpS3B3aTRiemNkOUQ0YmFQSkNtbUJDLTR5NFNJdlJlYkdXc2hjUk02UkgtNHJVNlNZNnU1VEJlZzB4MUxP?oc=5",
-    "src": "파이낸셜포스트",
-    "r": "kr",
-    "ts": "2026-12-12T07:00",
-    "s": "미국의 관세 장벽과 자국 우선주의 기조가 강화되는 가운데 현대차그룹의 글로벌 현지화 전략이 주목받고 있습니다.",
-    "p": "미국 조지아 메타플랜트 조기 가동 등 현지 완결형 생산 체제 구축이 통상 리스크 방어의 핵심 열쇠로 꼽힙니다."
-  },
-  {
-    "c": "tire",
-    "o": "Tire Discounters Sells Commercial Tire Operations",
-    "h": "타이어 디스카운터스, 상용 타이어 사업 매각…리테일 성장에 집중",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUJyM19RV3U4WkRLZU93UGc4aHZwVHcxQnNCWmFZTzc5LV9BeVBVN0xwNVdZYlhJc3hxY1Y1SmVpM29mVG1iSGVpZzZCNHNrQ1MxVC1DYnhWTkVSVW5IUEhUdUlxS3FYTjhQaU9vcTczSGpxaEhLRV9jZTZhbm4xQ09aWGsxMlR3T2M3bTBBajRqaXZ6Si1IRkkwNWRocWpOM2pMWVlfRXh1T3NQQWYyWVZJeTA?oc=5",
-    "src": "Modern Tire Dealer",
-    "r": "global",
-    "ts": "2026-12-12T06:50",
-    "s": "미국 대형 타이어 체인 타이어 디스카운터스가 상용(커머셜) 타이어 사업을 사우던 타이어마트와 라이스 타이어에 매각했습니다. 사우던 타이어마트는 여러 브랜드로 운영되던 상용 점포 6곳을, 라이스 타이어는 버지니아 리치먼드 지역의 옛 리트 타이어(Leete Tire) 상용 점포 2곳을 인수했습니다. 회사는 창업 50주년을 맞은 올해 리테일 타이어·자동차 서비스 사업에 자원과 투자를 집중하겠다고 밝혔습니다.",
-    "p": "인수로 키운 상용 사업을 정리하고 리테일에 집중하는 흐름은, 상용 타이어가 규모의 경제와 서비스망이 필요한 영역임을 보여줍니다. 미국 유통망의 사업 재편은 브랜드 공급 구도에도 영향을 줄 수 있습니다."
   }
 ]
