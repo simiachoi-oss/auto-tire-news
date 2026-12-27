@@ -1,6 +1,127 @@
 [
   {
     "c": "ev",
+    "o": "[자동차 인사이드] 기아 EV2, 네덜란드 올해의 차로 선정돼...프랑스 르노4 제치고 유럽 소형 EV 돌풍",
+    "h": "[자동차 인사이드] 기아 EV2, 네덜란드 올해의 차로 선정돼...프랑스 르노4 제치고 유럽 소형 EV 돌풍",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2lTMmJoRGJ3eERqeHJ4Z0hEdzJDV0dXbkhvcjU0SXV5cDAxaFZSWnpfcWFjQ05WMXBHZDFDSXB6Nlg0NjdSWFlNVm5Ka3phTFFnbzVMaVBDZW9WODJIN1NxZlppMnFnRGVHNkJOLXlmdTk4Q1JvMEo4ZFRZY3RWSWVn?oc=5",
+    "src": "글로벌이코노믹",
+    "r": "kr",
+    "ts": "2026-12-28T06:25",
+    "s": "기아 EV2가 프랑스 르노4를 제치고 네덜란드 올해의 차로 선정됐다는 소식입니다. 유럽 소형 전기차 시장에서 돌풍을 일으키고 있다고 짚었습니다.",
+    "p": "유럽 소형 전기차 시장에서의 수상은 브랜드 인지도와 판매 확대에 긍정적으로 작용할 수 있으나, 실제 수주·생산 물량과 OE 타이어 공급 확대로 이어지는지는 지켜볼 만합니다."
+  },
+  {
+    "c": "part",
+    "o": "“메모리값 올라 테슬라 AI4 원가 2배”..AI 반도체 부품난 심화!",
+    "h": "“메모리값 올라 테슬라 AI4 원가 2배”..AI 반도체 부품난 심화!",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HaXBheVRQbnV5ZjFNWS0zTVAwS2UxcFFpVEJRVDlnR1RZQjVtQ29NTkRtN0Q1dmxsM2dxUkc5QjZ5MDFoenZreEZCMWlRVTU0NTdCbUU5dzl1NDV0VkVhQWZCYncwOTROZnRoZURDQlRlX1lMNmc?oc=5",
+    "src": "데일리카",
+    "r": "kr",
+    "ts": "2026-12-28T06:11",
+    "s": "메모리 가격 상승으로 테슬라의 AI4 반도체 원가가 두 배로 오르는 등 AI 반도체 부품난이 심화되고 있다는 기사입니다.",
+    "p": "AI 칩 수요발 메모리 가격 상승이 완성차 전자부품 원가와 판가에 번질 수 있어, 부품 조달·원가 압력의 후속 흐름을 지켜볼 만합니다."
+  },
+  {
+    "c": "car",
+    "o": "[2027 K-자동차, 성장의 해법] ① 중국차 해외 생산 560만대 시대…현대차·기아 '현지화'가 승부처",
+    "h": "[2027 K-자동차, 성장의 해법] ① 중국차 해외 생산 560만대 시대…현대차·기아 '현지화'가 승부처",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EbXVmVWlVcXZpalNONU0zY3BEQi1ialdZZThCU21vSmJtNU9zNkVkWHVPQ1pwdVlKSkdka09jYVdXUUFONV9Zd194Q2lzN0RzWm5yTkJXaFVCeUtH?oc=5",
+    "src": "뉴스핌",
+    "r": "kr",
+    "ts": "2026-12-28T06:01",
+    "s": "2027년 한국 자동차산업의 성장 해법을 짚는 기획 첫 편으로, 중국차의 해외 생산이 560만 대 시대에 접어든 가운데 현대차·기아의 현지화가 승부처가 될 것이라고 전합니다.",
+    "p": "중국 업체의 해외 현지 생산 확대는 완성차는 물론 현지 조달로 진출하는 부품·타이어 업계의 경쟁 구도에도 영향을 줄 수 있어, 한국 업체의 현지 생산 전략을 함께 지켜볼 만합니다."
+  },
+  {
+    "c": "part",
+    "o": "삼성전자 하만, 디지털 콕핏 생산량 저조… 獨 ZF ADAS 사업 인수 시너지는",
+    "h": "삼성전자 하만, 디지털 콕핏 생산량 저조… 獨 ZF ADAS 사업 인수 시너지는",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaGNpd3doUEpqWE1mMmpkcXNyWE9BTnI3OFRYdmktVlRwM2lKdXZaSHlES2JFR1I4U2haTnA2NGRraFdSbmV1T0JQVVZxWUw1V01PMWw1SzdnRGl6TFFYOFNNYUJlVktESU9mQ0k3ekZLcDJYOVlEbi04ZEtXd0dPMk1B?oc=5",
+    "src": "Chosunbiz",
+    "r": "kr",
+    "ts": "2026-12-28T06:00",
+    "s": "삼성전자 하만의 디지털 콕핏 생산량이 저조한 가운데, 독일 ZF ADAS 사업 인수의 시너지에 관심이 쏠린다는 기사입니다.",
+    "p": "차량용 전장에서 디지털 콕핏과 ADAS의 결합이 진행되는 가운데, 부품사의 사업 재편이 공급망 구도에 어떤 변화를 줄지 지켜볼 만합니다."
+  },
+  {
+    "c": "ev",
+    "o": "［자동차 인사이드］비야디, 300만 대 무료 OTA 착수…현대차 SDV 변수",
+    "h": "［자동차 인사이드］비야디, 300만 대 무료 OTA 착수…현대차 SDV 변수",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVHJLbEtRSXRDb3hIbWtKOVJobFlzMXY2Z2ljQWtrN0xZN3pvWEJUdzJyWXo5VFFtck9MSENMODhJeVJWdjJuaEVfVklXN0pTY3NUQU5CTzBKX2pjekpGZFNWdU9lMTNqeEI1Q1BibGxkM0JRelE5QS1Yc05xdkpicXNR?oc=5",
+    "src": "글로벌이코노믹",
+    "r": "kr",
+    "ts": "2026-12-28T04:53",
+    "s": "비야디가 300만 대를 대상으로 무료 OTA(무선 소프트웨어 업데이트)에 착수하면서, 현대차의 SDV(소프트웨어 중심 차량) 전략에도 변수가 될 수 있다는 기사입니다.",
+    "p": "대규모 무선 업데이트가 소비자 기대 수준을 높이면, 완성차의 소프트웨어 역량과 전장·부품 조달이 경쟁 요소로 떠오를 수 있습니다."
+  },
+  {
+    "c": "car",
+    "o": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수",
+    "h": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5",
+    "src": "데일리25",
+    "r": "kr",
+    "ts": "2026-12-28T04:45",
+    "s": "현대차가 엔비디아 기술을 먼저 활용하고, 2029년에는 자체 AI로 자율주행에 승부수를 던진다는 기사입니다.",
+    "p": "자율주행 칩과 소프트웨어의 내재화 속도가 향후 차량 전자부품 공급망과 원가 구조에 영향을 줄 수 있어, 기술 로드맵의 실행 여부를 지켜볼 만합니다."
+  },
+  {
+    "c": "ev",
+    "o": "BYD, 경형 전기차 ‘RACCO’ 공개…일본 경차 시장 본격 진입 선언",
+    "h": "BYD, 경형 전기차 ‘RACCO’ 공개…일본 경차 시장 본격 진입 선언",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ydEV6SnZtQmlzbWVvd1JEekZyMGpCWUI0Ymtsc2FKMnJ5dEVSaFVDQnJDdjlxVmdna1gwU2pfenJJSHJCcUtmMG5VZUI?oc=5",
+    "src": "다나와 자동차",
+    "r": "kr",
+    "ts": "2026-12-28T01:18",
+    "s": "비야디(BYD)가 경형 전기차 'RACCO'를 공개하며 일본 경차 시장에 본격 진입하겠다고 선언했다는 기사입니다.",
+    "p": "일본 경차는 현지 브랜드의 주력 영역인 만큼, 중국산 소형 전기차의 진입이 일본 시장 경쟁과 소형차 수요에 어떤 파장을 줄지 지켜볼 만합니다."
+  },
+  {
+    "c": "car",
+    "o": "포드, 독일 자동차 생산 100년 역사에 마침표…2,300명 고용 영향",
+    "h": "포드, 독일 자동차 생산 100년 역사에 마침표…2,300명 고용 영향",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DNVprN1hvaXFvRHRQQk5zNUUycGhaV2NpOTJYTFZOSzBTTHdIcDB3VVctV0RocTUzZDFheVNKanNnZ1g0MF80MGFPRjYtRTFQUGNMUi1DTmM0MU92VWk5alRackE5TkVaS3pTRWtNVjJyYkk?oc=5",
+    "src": "ESG비즈니스리뷰",
+    "r": "kr",
+    "ts": "2026-12-28T00:10",
+    "s": "포드가 독일 자동차 생산의 100년 역사에 마침표를 찍으며, 2,300명 고용에 영향이 있을 것이라는 기사입니다.",
+    "p": "유럽 완성차 생산 축소가 현지 공장과 협력 부품·타이어 공급망의 물량 재편으로 이어질 수 있는지 지켜볼 만합니다."
+  },
+  {
+    "c": "ev",
+    "o": "['26 격랑] 美·中 갈등이 가른 성적표…車 '고심' 배터리 '부활'",
+    "h": "['26 격랑] 美·中 갈등이 가른 성적표…車 '고심' 배터리 '부활'",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjRjdHdng4ZXZPQ1FVbk9yN0IyR3RpRmtWZDlIa2ZlVlJkNGt0V296WVZvQ09xTnZnMHF4QndrNFdEZ092aS1iTVpCRGFmWVROSU9nOThBOXdsZ9IBVEFVX3lxTE94a3dwVkRXM1BRRmZrQ1BuTEQ4YmRKcjdBaWd3RjlSVk92WnlXZUlqLXZBR3pEQnM0UnNhRnhOTzlXTnpib3V6VGdwYzJhR0dGR2hMTQ?oc=5",
+    "src": "더팩트",
+    "r": "kr",
+    "ts": "2026-12-28T00:00",
+    "s": "미·중 갈등이 성적표를 갈라놓은 가운데 자동차 업계는 고심하고 배터리는 부활했다는 2026년 결산 기사입니다.",
+    "p": "통상 갈등과 전동화 사이클이 완성차와 배터리의 업황을 엇갈리게 만들었음을 보여주는 구도로, 내년 산업 전망을 가늠하는 참고점이 될 수 있습니다."
+  },
+  {
+    "c": "car",
+    "o": "Column: Why expected first U.S. annual sales decline since 2022 isn’t a big deal",
+    "h": "Column: Why expected first U.S. annual sales decline since 2022 isn’t a big deal",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1R2WEJmQV81MVpCeFFiV0VqZ1ZZbDBreUtLSDhGVlQ2YTFzYkYxR2FrU3EtMHRITUtyV1ZpOVBPOGxfdXpaazZlbnE0QTJFTHM2NEFBRVJCNXo0dXpWb3VfU1dWX1VXZW9mNU45RUU1cXI0Z05CNktCSVpHb29FRGRB?oc=5",
+    "src": "Automotive News",
+    "r": "global",
+    "ts": "2026-12-27T21:00",
+    "s": "A column argues that the expected first annual decline in U.S. new-vehicle sales since 2022 is not a major concern.",
+    "p": "How deep the pullback in U.S. sales turns out to be may matter more for pricing, incentives and production plans than the headline decline itself."
+  },
+  {
+    "c": "trade",
+    "o": "美하원, 수입 타이어 규제 촉구…K-타이어 '촉각'",
+    "h": "美하원, 수입 타이어 규제 촉구…K-타이어 '촉각'",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YMktnaHNNRGhnZGVmVmpna2tKSS1uNF95VUc4YWZRQ0ZydUtPWjZvSzJKZ1lHaVAtcUh2Q3lnSDRnVGU0bmFXUWh4c0ZXbFlMZzlObWpXNFp6cUlGZWEwSUxyTQ?oc=5",
+    "src": "더구루",
+    "r": "kr",
+    "ts": "2026-12-27T07:00",
+    "s": "미국 하원에서 수입 타이어 규제를 촉구하는 움직임이 나오면서 한국 타이어 업계가 촉각을 곤두세우고 있다는 기사입니다.",
+    "p": "미국의 수입 타이어 규제 논의는 한국 업체의 대미 수출과 현지 생산 전략에 직접 변수로 작용할 수 있어 후속 동향을 지켜볼 필요가 있습니다."
+  },
+  {
+    "c": "ev",
     "o": "日 자동차 對中 투자, 반기 만에 역대 최악… EV 쇼크에 무너진 성장 신화",
     "h": "日 자동차 對中 투자, 반기 만에 역대 최악… EV 쇼크에 무너진 성장 신화",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXZ2MXhqX3preGZaWXhOcDBFbUtDUHk1bEJYdnZPMmtWWWtjMkJrc0V6VFdPNUwyN1dybTRuN3VIOFJ3M0hTaUp1bjYzT0htMUxHYkRkeXVTbG9tbDF4RFVCMXZPR0RDeTBNYkcwT0FHTlladjhsSFo0WEUxUzhodHVn?oc=5",
@@ -3353,148 +3474,5 @@
     "ts": "2026-12-14T20:28",
     "s": "전기차 배터리 잔여수명 표시가 내후년부터 의무화되며, 이를 계기로 중고 전기차 시장이 활성화되기를 기대하는 분위기입니다.",
     "p": "배터리 상태 정보가 공개되면 중고 전기차 잔존가치 산정 기준이 마련돼 진단·데이터 관련 수요도 늘 수 있습니다."
-  },
-  {
-    "c": "car",
-    "o": "판매 부진 中 자동차, 정부 ‘출혈 가격전쟁’ 단속 피해 우회 할인 총력",
-    "h": "판매 부진 中 자동차, 정부 ‘출혈 가격전쟁’ 단속 피해 우회 할인 총력",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVEwyUGFzc3daSTYxNlRfUllRY3l5TktmQ0tKLTFySkphOEQ5a2ZpMmxFQkZCQ3pMdW1wd05JUTdfdWUxaXpHUklHdHVUYklVS2dPMFR2ZkJObkdHU0J3bnAxYnY5eGFub2NFdHp1Vkw0LUZ2eV9YOTQ5Y3lBbVdCMzN3?oc=5",
-    "src": "글로벌이코노믹",
-    "r": "kr",
-    "ts": "2026-12-14T05:35",
-    "s": "판매 부진이 이어지는 중국 자동차 시장에서 정부의 '출혈 가격전쟁' 단속을 피해 우회 할인으로 판매를 밀어붙이는 움직임이 나타나고 있습니다.",
-    "p": "가격 경쟁이 규제 밖으로 옮겨가면 중국 업체의 수익성과 수출 가격에 영향을 줄 수 있습니다."
-  },
-  {
-    "c": "car",
-    "o": "신차보다 중고차·정비?... 미국 자동차 유통주에 '쏠린 눈'",
-    "h": "신차보다 중고차·정비?... 미국 자동차 유통주에 '쏠린 눈'",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KQXUwY3B0TUZpU2s1VHFHUnhJbmFkSXFhM1d0MHZTck9yQ202RjRNd2lMUDcyY004bm5ZaEhsMmQ3ZE9aY1JmNnJHSy1FT0Y0UEpXMTZPdFFvNG0wM1gwazRyU05JZnpROEVZcUpici1CWXFFaTE40gF3QVVfeXFMTUpBdTBjcHRNRmlTazVUcUdSeEluYWRJcWEzV3QwdlNyT3JDbTZGNE13aUxQNzJjTThublloSGwyZDdkT1pjUmY2ckdLLUVPRjRQSlcxNk90UW80bTAzWDBrNHJTTklmelE4RVlxSmJyLUJZcUVpMTg?oc=5",
-    "src": "핀포인트뉴스",
-    "r": "kr",
-    "ts": "2026-12-14T05:14",
-    "s": "미국에서 신차보다 중고차와 정비 쪽에 눈이 쏠리며 자동차 유통 관련 주식이 주목받고 있다는 소식입니다.",
-    "p": "신차 수요 둔화 국면에서 애프터마켓과 정비 수요가 타이어 판매 채널의 무게를 키울 수 있습니다."
-  },
-  {
-    "c": "car",
-    "o": "자동차 넘어 반도체·물류까지…현대차그룹, 로봇 사업 수익화 공략 [휴머노이드 상용화 시동]",
-    "h": "자동차 넘어 반도체·물류까지…현대차그룹, 로봇 사업 수익화 공략 [휴머노이드 상용화 시동]",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LZVFEaFVxTnZDbzlfQVBuR09waWVSZE93M295aDNyM0ZnbkJabENEakFybXc0NElxSFc5WGxKYzFDaXgtNXlGNE96T21BZERFZE05Qg?oc=5",
-    "src": "이투데이",
-    "r": "kr",
-    "ts": "2026-12-14T05:00",
-    "s": "현대차그룹이 자동차를 넘어 반도체와 물류까지 로봇 사업을 넓히며 수익화를 노린다는 내용입니다.",
-    "p": "완성차 그룹의 사업 다각화가 부품·물류 밸류체인의 협업 구조를 바꿀 수 있습니다."
-  },
-  {
-    "c": "part",
-    "o": "“50년 한우물 팠는데…” 전기차 시대가 두려운 2만 부품업체들",
-    "h": "“50년 한우물 팠는데…” 전기차 시대가 두려운 2만 부품업체들",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Ha1RJeDhNLTVTSU4zMHJOLWFMZmFuT0pSUHdTVWdmNmt4eWZpWmw2WDUxM3JQcWRFMmpsNFd1SUluOGUwUnBLX21LeU5oc0p0OXpNOTh3?oc=5",
-    "src": "중앙일보",
-    "r": "kr",
-    "ts": "2026-12-14T05:00",
-    "s": "내연기관 부품을 오래 만들어 온 2만여 개 부품업체가 전기차 시대를 두려워하는 현장을 담은 취재입니다.",
-    "p": "구동계 부품 수요가 줄면 부품사 구조조정과 완성차의 협력사 관리 부담이 함께 커질 수 있습니다."
-  },
-  {
-    "c": "ev",
-    "o": "안방 뚫린 전기차, 중국산이 44%…“로봇청소기 꼴 난다” 패닉",
-    "h": "안방 뚫린 전기차, 중국산이 44%…“로봇청소기 꼴 난다” 패닉",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UODBBZFdKZ1JxLU51NGZaRzNWaGtHWjZTNlBFdVNfeDl0bmx2TEx4TTNMQy1MUjRVVTloZ0tDYlhzWDRqM1VMR292aXNuYjZiUmgxTkVfejl5WklnSlVmbGlB?oc=5",
-    "src": "미주중앙일보",
-    "r": "kr",
-    "ts": "2026-12-14T05:00",
-    "s": "자국 시장 전기차에서 중국산 비중이 44%에 이르자 업계가 '로봇청소기 꼴'이라며 위기감을 드러냈다는 보도입니다.",
-    "p": "가격 경쟁력 있는 중국산 전기차의 확산은 현지 완성차와 부품·타이어 공급 구조에 압박이 될 수 있습니다."
-  },
-  {
-    "c": "tire",
-    "o": "“사륜구동이면 눈길도 안심인 줄 알았는데”…시속 40km 제동시험의 간격",
-    "h": "“사륜구동이면 눈길도 안심인 줄 알았는데”…시속 40km 제동시험의 간격",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZjNuT1BsRGM2LU02d0FYenJkdm9GSlpHWlQxR1FVMU5NbTl6YnhIVG5mazhMa1gybEVtM1czRUJ3MGJrMXVyNXNiMDFxZDZoMHNyS19oRjZVVjdXa3NnM1FOTV9oTTM3TkVFQmtFTldZYzlCd0lVbnlDel9wWHRGLUhBb2psWlE?oc=5",
-    "src": "뉴스와",
-    "r": "kr",
-    "ts": "2026-12-14T01:00",
-    "s": "사륜구동이면 눈길도 안심이라는 통념을 시속 40km 제동시험으로 되짚은 기사입니다. 같은 조건에서도 제동거리에 차이가 났다는 결과를 전합니다.",
-    "p": "겨울철 안전 성능이 구동 방식만이 아니라 타이어 접지력에 좌우된다는 점이 소비자 인식과 겨울용 타이어 판매 논리에 영향을 줄 수 있습니다."
-  },
-  {
-    "c": "trade",
-    "o": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
-    "h": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
-    "src": "Reuters",
-    "r": "global",
-    "ts": "2026-12-14T00:59",
-    "s": "미국 무역대표가 베트남이 미국산 공산품에 대한 관세를 0%로 낮출 것이라고 밝혔습니다.",
-    "p": "베트남의 대미 관세 인하가 이어지면 아세안 생산 거점을 둔 자동차·부품사의 무역 환경도 함께 달라질 수 있습니다."
-  },
-  {
-    "c": "car",
-    "o": "[자동차] 기아 국제지상군방위산업전서 특수차 4종 최초 공개·KG 모빌리티 렉스턴 PHEV 실내 디자인 공개…현대차그룹 PV5 WAV 기술 영상 국내 시상식 2개 수상",
-    "h": "[자동차] 기아 국제지상군방위산업전서 특수차 4종 최초 공개·KG 모빌리티 렉스턴 PHEV 실내 디자인 공개…현대차그룹 PV5 WAV 기술 영상 국내 시상식 2개 수상",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02b0ZZOU5tMVJveThMTFZEUjQ0VW9wTGFDeWpPdlNENmIyaHJpSjZIYlh1N294aXZySnV2czVWdkNVTHZiRS1rZVNSS3QtdnNRU21jMVpLM29BUEV6SnV6SS1NbXM0aTJtM2N4M3E5ejFkQQ?oc=5",
-    "src": "웹이코노미",
-    "r": "kr",
-    "ts": "2026-12-14T00:06",
-    "s": "기아가 국제지상군방위산업전에서 특수차 4종을 처음 공개했고, KG모빌리티는 렉스턴 PHEV 실내 디자인을, 현대차그룹은 PV5 WAV 기술 영상으로 국내 시상식에서 상 2개를 받았습니다.",
-    "p": "특수차·목적기반차량 라인업 확대는 특수 규격 부품과 타이어 수요로 이어질 수 있습니다."
-  },
-  {
-    "c": "ev",
-    "o": "중국산 자동차, 충전·급유 없이 1,196km 주행…전 Top Gear 진행자 놀라",
-    "h": "중국산 자동차, 충전·급유 없이 1,196km 주행…전 Top Gear 진행자 놀라",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPMHAzaWNOUVpaRERaVkF6THYyaTh2VU1xM2ZBZkJrZUF2Q0ltcmFtaS1RdjJ6QURkQ2syU19ON3ZoVk9pTzJvVW1mWnROWEtudWhlX1dKQ1FfRnlHNnNiQVVXYzZQQVZRdjdFYy0xMzI5dHhlb0hjOU1WZnFXZGx1NlRoX3B6SlZ6MkUtUEZWa1JMNkhiRW10MUxzbUdEaTQxNnlvdzJvbkZ3elBaVjE4VnA0N2NVdDJXZ0tCNVZvbHdweUhKUEtjRVN6bHNza19vQUN2RUhTdmEwZDl2SkQ4ck0ya2VxS1RkZDcwTWc1NHM3Ynh4U1VKdjIzVHBmemJHLVpwLWVtdnhEYnIyZVFzQ0dWSFpMekVhVVUzeU1DSFhUcUtrSDdrbU5kbnJGdXhWU0cyYzJiczhzOFJRR1p4bG9aUkR5RUJrRnBvUGFCY0lNVGFzMUdWcVlpcHI2MmxOa2VvUHFR?oc=5",
-    "src": "IDNFinancials",
-    "r": "kr",
-    "ts": "2026-12-14T00:00",
-    "s": "중국산 자동차가 충전이나 급유 없이 1,196km를 주행했다는 시연에 전직 탑기어 진행자가 놀라움을 보였다는 소식입니다.",
-    "p": "주행거리 경쟁이 이어지면 배터리와 차량 중량 설계, 나아가 타이어의 저마모·저소음 요구에도 영향을 줄 수 있습니다."
-  },
-  {
-    "c": "tire",
-    "o": "노동부, '금호타이어 신입 사망' 곧 조사...범위 확대 가능성",
-    "h": "노동부, '금호타이어 신입 사망' 곧 조사...범위 확대 가능성",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80MXVDX0F0REhZNy1vclViWTNuTFh3TVIzTlZMaUlRdFFLYTNOT0NCX01HTHRUYkRRV2dfWHZJQTBIcU1rZGwwVEp3ZTFSWFdQLWdwd1Nwd3BnQUxtOFNldlZwLXJmZGhSTnRBbjh5U2pGWlMzRXc?oc=5",
-    "src": "YTN",
-    "r": "kr",
-    "ts": "2026-12-13T22:29",
-    "s": "고용노동부가 금호타이어 입사 1년차 직원 사망 사건을 곧 조사하겠다고 밝혔고, 조사 범위가 확대될 가능성도 제기됐습니다. 앞서 직장 내 괴롭힘 의혹이 제기된 사안입니다.",
-    "p": "타이어 업계의 노사·인권 이슈가 행정 조사로 번지면 ESG 인증과 고객사·협력사 평가에도 부담이 될 수 있습니다."
-  },
-  {
-    "c": "part",
-    "o": "경주 e-모빌리티 연구시설 4곳 확대…미래차 산업 전환 본격화",
-    "h": "경주 e-모빌리티 연구시설 4곳 확대…미래차 산업 전환 본격화",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tTklHZGZLbjRmZGgzMVNyUG9uOXVfeElEYUQ2bTJSQ01YYXl2WXkyNFBfQWJHeEZLeXZiVWp3ZExYbmx6QVBJa0cwSThJVVI3aUE?oc=5",
-    "src": "노컷뉴스",
-    "r": "kr",
-    "ts": "2026-12-13T21:13",
-    "s": "경주 e-모빌리티 연구단지의 연구시설이 4곳으로 확대되며 미래차 산업 전환을 본격화한다는 소식입니다.",
-    "p": "지역 연구 인프라 확충이 미래차 부품·소재의 시험·인증 수요를 끌어낼 수 있습니다."
-  },
-  {
-    "c": "car",
-    "o": "Audi ends 2026 with U.S. plant cliff-hanger",
-    "h": "Audi ends 2026 with U.S. plant cliff-hanger",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN3hjbkk4OVlmS0hOM1Zsd0Fybm5IdGZBUFJ0Y255SzhJTnN6RmM0VWlMaGkwX0UydGlQZkNGMlhfM1ZPZG9WRkJkN0dvaXRHbS12a1pyQXZCVGRCTEhfbUVkMjFmUkx3NHdoYVBDdVV4SXpFdHlzRHM1U3BzaTVEZ19aQQ?oc=5",
-    "src": "Automotive News",
-    "r": "global",
-    "ts": "2026-12-13T21:00",
-    "s": "아우디가 2026년을 미국 공장 건설 여부를 확정하지 못한 채 마무리한다는 소식입니다.",
-    "p": "관세 대응을 위한 현지 생산 결정이 늦어지면 미국 내 판매 가격과 공급 계획의 불확실성이 커질 수 있습니다."
-  },
-  {
-    "c": "ev",
-    "o": "China dominates the EV battery supply chain. Can North America catch up?",
-    "h": "China dominates the EV battery supply chain. Can North America catch up?",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3RyWXJUT2xTSDZGczhRc182V1VrZGMwZXFfbWpGUHRYN3VYV1BGeWFOaVREQWZZcGg4RjVaUTF2Q1Z1eDFiclpWX084cG1VN3BwSHdBZ1RhdlhMVXFIbXEwVDBPYkJqTzNYYlZKU1VKYk9ESTJkQUowQlF4eGV0Rjd1Zzg5U2YtdlU4YUY1NWhYcDl5ejc5aGZtM2xSQ0JG?oc=5",
-    "src": "Automotive News",
-    "r": "global",
-    "ts": "2026-12-13T20:00",
-    "s": "전기차 배터리 공급망에서 중국의 우위가 이어지는 가운데 북미가 이를 따라잡을 수 있는지 짚은 기사입니다.",
-    "p": "배터리 공급망의 지역 편중은 완성차의 원가와 현지 조달 요건 대응에 계속 부담이 될 수 있습니다."
   }
 ]
