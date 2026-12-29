@@ -1,6 +1,17 @@
 [
   {
     "c": "car",
+    "o": "Waymo wins PennDOT approval for driverless operations in Pennsylvania",
+    "h": "웨이모, 펜실베이니아서 첫 무인 운행 인증…필라델피아·피츠버그 등 4개 카운티, 고속도로는 제외",
+    "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities",
+    "src": "PennDOT",
+    "r": "global",
+    "ts": "2026-12-29T06:54",
+    "s": "펜실베이니아주 교통부(PennDOT)가 12월 28일 웨이모를 무인 고도자동화차량(HAV) 운행 인증 대상으로 승인했다고 발표했습니다. 2022년 액트130법에 따라 7월 신청 뒤 여러 차례 보완을 거쳐 최소 기준을 충족했다고 판단한 것으로, 펜실베이니아에서 무인 운행이 승인된 것은 처음입니다. 대상 지역은 앨러게니(피츠버그 일대), 델라웨어, 몽고메리, 필라델피아 카운티의 일부 지자체이며 고속도로는 제외됩니다. 등록 차량은 75대이고, 상업 운행을 위해서는 주 공익사업위원회(PUC)의 추가 허가(필라델피아는 필라델피아 주차청)와 운행 개시 10일 전 지자체 통지가 필요하며 PUC 심사에 수개월이 걸릴 전망입니다. 필라델피아 인콰이어러는 필라델피아가 먼저 열리고 피츠버그 지역은 2027년에 서비스가 시작될 것으로 봤습니다.",
+    "p": "웨이모는 12월 22일 연례 결산에서 2026년 상업 서비스 도시를 5개에서 15개로 늘리고 차량 7,000대 이상, 최근 한 주 92만 5,000회 이상 운행, 주당 700만 마일 이상 주행, 누적 무인 주행 4억 2,000만 마일을 기록했다고 밝혔습니다. 다만 같은 날 캘리포니아 공공요금위원회(CPUC)가 미성년자 운송 규정 위반 387건을 들어 250만 달러 제재를 제안했고 웨이모는 이의를 제기하며 청문을 요청한 상태입니다. 펜실베이니아 승인은 로보택시의 지역 확장과 규제 리스크가 동시에 커지고 있음을 보여줍니다."
+  },
+  {
+    "c": "car",
     "o": "[2027 K-자동차, 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브로",
     "h": "[2027 K-자동차, 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브로",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBySGZMc2szUmczUm5lR1lsZ2p1N1hvbzVKVUw0Rlc4V0ZiT0xUQkpSbkhmcVl2NjRFV3o0WE53b01GRzh1UUgtZXY1YjZ4SUhVMmxzZV93R3RwVVpl?oc=5",
@@ -13,13 +24,13 @@
   {
     "c": "car",
     "o": "BYD-Land Rover Feud Heralds Fiercely Competitive 2027 For Europe Cars",
-    "h": "BYD-Land Rover Feud Heralds Fiercely Competitive 2027 For Europe Cars",
+    "h": "BYD·재규어랜드로버 '디펜더' 디자인 소송전…헤이그 EU 판매 금지 유지, 로테르담 저작권 청구는 기각",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclRXZll2WjRod3pUbHZYRy1wTmphaVpDck5McHZqRmRjR21Wd3ZmSEE5NVQ0QUFGY1dLcFpFamtYS3Bvc2V5LUVoSERPTHNKRFFLT3k5TEtZRGZEbkE1NUpWV1JFeGFaRWlBS05kYzkwQUV3d055M2VlY0JMU0kyWGNraGVJZy0yUC1lMGxKZ1dxV1BXbE5QeFlPMDVseTRFQkNiOG53X3I4MTQtcEpsLUQtZlBNQk1OS3g1b3RYdi0?oc=5",
     "src": "Bloomberg",
     "r": "global",
     "ts": "2026-12-29T06:01",
-    "s": "A dispute between BYD and Land Rover is being read as a sign of fierce competition in Europe's car market heading into 2027.",
-    "p": "Intensifying competition in Europe could pressure pricing and local production plans for automakers and their tire and parts suppliers."
+    "s": "블룸버그가 12월 28일 보도한 대로 비야디(BYD)와 재규어랜드로버(JLR)의 '디펜더' 디자인 분쟁이 2027년 유럽 자동차 시장의 격렬한 경쟁을 예고하는 사례로 읽힙니다. 네덜란드 헤이그 지방법원은 11월 20일 BYD의 7인승 플러그인 하이브리드 SUV '티7(방정표 브랜드)'이 JLR의 등록 디자인을 침해했다며 EU 전역 판매·수입·생산을 잠정 금지했고(위반 시 하루 10만 유로 또는 차량당 2만 5,000유로, 최대 1,000만 유로), BYD는 11월 23일 항소했습니다. BYD는 12월 15일 런던 고등법원에서 디펜더의 영국 디자인 권리를 무효로 하려는 소송을 냈고, JLR은 12월 18일 호주 연방법원에 판매 차단을 청구했습니다.",
+    "p": "로테르담 지방법원은 12월 22일 JLR의 저작권·부정경쟁 청구를 기각하고 소송비 약 2만 8,042유로를 JLR이 부담하라고 판시했으며, 헤이그의 EU 잠정 금지는 그대로 유지됩니다. 티7은 영국에서 4만 7,995파운드(약 6만 1,360달러)에 판매되며 12월 9일 영국에 출시돼 내년 1월 인도를 앞둡니다. 디펜더는 2025년 세계 판매 10만 대 이상인 JLR의 대표 모델이고, JLR은 4,000명 감원을 추진 중입니다. 중국계 유사 디자인 차량의 유럽 확산과 유럽 제조사의 디자인 권리 방어가 맞부딪히는 가운데, 완성차·부품 가격 경쟁이 더 거세질 수 있습니다."
   },
   {
     "c": "tire",
@@ -46,35 +57,35 @@
   {
     "c": "tire",
     "o": "Bridgestone Named Exclusive Tire Partner for Lamborghini Temerario Spyder",
-    "h": "Bridgestone Named Exclusive Tire Partner for Lamborghini Temerario Spyder",
+    "h": "브리지스톤, 람보르기니 '테메라리오 스파이더' 독점 타이어 파트너…포텐자·블리자크 8개 사이즈",
     "url": "https://s19532.pcdn.co/lamborghini-temerario-spyder-bridgestone-tires/",
     "src": "Tire Review",
     "r": "global",
     "ts": "2026-12-29T05:00",
-    "s": "Bridgestone has been named the exclusive tire partner for Lamborghini's Temerario Spyder.",
-    "p": "The tie-up highlights premium OE fitment competition among tire makers and how supercar partnerships support brand positioning."
+    "s": "브리지스톤이 11월 19일 발표한 대로 람보르기니의 신형 '테메라리오 스파이더(Temerario Spyder)'의 독점 타이어 파트너를 맡습니다. 쿠페용으로 개발한 라인업을 그대로 적용해 서머·트랙용 포텐자 스포츠(Potenza Sport)와 포텐자 레이스(Potenza Race), 윈터용 블리자크 6(Blizzak 6)을 공급하며, 20·21인치 8개 사이즈로 유럽에서 개발·생산합니다. 펑크 시에도 최대 시속 80km로 80km를 달릴 수 있는 런플랫 인증 포텐자 스포츠도 선택할 수 있습니다.",
+    "p": "브리지스톤은 람보르기니의 공식 기술 파트너로서 초고성능 브랜드 OE 공급을 이어가고 있습니다. 타이어리뷰가 12월 28일 보도했으며, 원 발표는 11월 19일입니다. 프리미엄 OE 의존도가 높은 브랜드의 포트폴리오 전략을 보여주는 사례입니다."
   },
   {
     "c": "tire",
     "o": "Hankook Tire Wins Sustainability Award for Natural Rubber Traceability",
-    "h": "Hankook Tire Wins Sustainability Award for Natural Rubber Traceability",
+    "h": "한국타이어, SP '2026 환경 리더십 어워드' 수상…이토추 주도 '프로젝트 트리' 천연고무 추적성 성과",
     "url": "https://www.tirereview.com/hankook-tire-natural-rubber-traceability-award/",
     "src": "Tire Review",
     "r": "global",
     "ts": "2026-12-29T02:00",
-    "s": "Hankook Tire has won a sustainability award for its natural rubber traceability efforts.",
-    "p": "Traceability in natural rubber supply chains is becoming a key sustainability issue, and the recognition may strengthen Hankook's standing with global OE customers."
+    "s": "한국타이어가 12월 3일(미국 현지) 발표한 내용에 따르면, 자동차 완성차·부품사 환경 협의체인 SP(Suppliers Partnership for the Environment)가 주관하는 '2026 환경 리더십 어워드'에서 '지속가능한 관행 실행의 창의성(Creativity in Implementing Sustainable Practices)'상을 받았습니다. 수상자는 10월 28일 인디애나폴리스 행사에서 발표됐고, 한국타이어는 11월 18일 국내에서도 소식을 전했습니다. 평가 대상은 일본 이토추(ITOCHU)가 주도하는 천연고무 추적성 프로젝트 '프로젝트 트리(Project TREE)'에 참여해 블록체인 기반 추적 시스템, 농가가 수집하는 GPS 기반 재배지 위치 데이터, 현장 검증, 위성 모니터링, 거래 기록으로 공급망 투명성을 높이고 소규모 고무 농가의 참여를 지원한 성과입니다.",
+    "p": "한국타이어는 프로젝트 트리를 통해 추적 가능한 천연고무를 타이어 생산에 적용하고, 영국 유통업체 유러피언 타이어 엔터프라이즈(ETEL)와 협력해 해당 원료를 쓴 타이어를 판매하고 있습니다. 타이어 판매와 연계한 인센티브로 소농·수집상·현지 유통상을 지원하며 산림 벌채 위험을 관리합니다. 한국타이어는 2021년 금산공장을 시작으로 헝가리 러차러마시(Rácalmás), 대전, 중국 자싱 등 4개 생산거점에서 ISCC PLUS 인증을 받았습니다. 타이어리뷰가 12월 28일 이 수상을 다시 보도했으며, 원 발표는 10월 28일입니다."
   },
   {
     "c": "car",
     "o": "현대차그룹, 美 IIHS 톱 세이프티 어워즈 18개 차종 선정…3년 연속 최다",
-    "h": "현대차그룹, 美 IIHS 톱 세이프티 어워즈 18개 차종 선정…3년 연속 최다",
+    "h": "현대차그룹, 美 IIHS 2026년 평가서 18개 차종 선정…3년 연속 글로벌 최다(17개 TSP+)",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDQjBsZS1oWTBwck9fNVNlOEx5VGlZMklEZEJKem04NU9NZ1JWbHh0TUxzUjJqUjhsRXNGaXVmaHY1Smo4T2t2aEFBYXR1YXJLOWJuZXhYemsyUzhxa2hkNWdROUpvSlg5?oc=5",
     "src": "IT타임스",
     "r": "kr",
     "ts": "2026-12-29T00:42",
-    "s": "현대차그룹이 미국 IIHS의 톱 세이프티 어워즈에서 18개 차종이 선정되며 3년 연속 가장 많은 차종을 올렸다고 전해집니다.",
-    "p": "미국 안전성 평가에서의 연속 최다 수상은 판매에 긍정적인 요인이 될 수 있으며, 신차에 적용되는 안전·부품 사양 경쟁에도 관심을 둘 만합니다."
+    "s": "현대차그룹이 12월 28일(한국시간) 미국 고속도로안전보험협회(IIHS)의 2026년 충돌안전 평가에서 현대·기아·제네시스 18개 차종이 톱 세이프티 어워즈에 선정돼 글로벌 자동차그룹 가운데 가장 많았다고 밝혔습니다. 이 가운데 17개 차종이 최고 등급인 TSP+를 받았고, 현대차 아반떼(미국명 엘란트라)만 TSP입니다. 브랜드별로는 현대차 7개(아이오닉 5·아이오닉 9·코나·투싼·싼타페·팰리세이드·쏘나타), 기아 5개(EV9·스포티지·쏘렌토·텔루라이드·K4), 제네시스 5개(GV60·GV70·GV70 전동화·GV80·G80)가 TSP+를 받았습니다.",
+    "p": "현대차그룹은 2024년 22개, 2025년 21개에 이어 3년 연속 최다 선정 기록을 이었고, 2026년 TSP+ 61개 가운데 17개를 그룹이 가져갔습니다(3월 발표 때는 16개). 올해 IIHS는 전방 충돌방지장치 기본 탑재를 의무화하고 차대차 충돌방지 평가를 새로 넣는 등 기준을 강화했습니다. 선정은 미국 판매 모델 기준이며 팰리세이드·스포티지·쏘렌토·텔루라이드·G80 등은 특정 시점 이후 생산분에만 적용됩니다. 수상은 판매에 긍정적 요인이지만 안전사양 기본 탑재에 따른 원가·부품 수요도 함께 봐야 합니다."
   },
   {
     "c": "part",
@@ -284,6 +295,17 @@
     "ts": "2026-12-28T00:00",
     "s": "미·중 갈등이 성적표를 갈라놓은 가운데 자동차 업계는 고심하고 배터리는 부활했다는 2026년 결산 기사입니다.",
     "p": "통상 갈등과 전동화 사이클이 완성차와 배터리의 업황을 엇갈리게 만들었음을 보여주는 구도로, 내년 산업 전망을 가늠하는 참고점이 될 수 있습니다."
+  },
+  {
+    "c": "tire",
+    "o": "ACTN donates $10,000 to TIA Tire Industry Scholarship",
+    "h": "미국 상용타이어네트워크(ACTN), TIA 장학기금에 1만 달러 기부…2026년 17명에 4만 2,500달러 지급",
+    "url": "https://www.tirereview.com/actn-tire-industry-scholarship-donation/",
+    "src": "Tire Review",
+    "r": "global",
+    "ts": "2026-12-28T00:00",
+    "s": "타이어산업협회(TIA)가 미국 상용타이어네트워크(ACTN)의 1만 달러 장학기금 기부를 10월 26일 공개했고, 타이어리뷰가 12월 27일 다시 전했습니다. 기부는 TIA 최고경영자(CEO) 딕 거스트가 댈러스에서 열린 ACTN 연례총회에서 장학사업 성과를 소개한 뒤 이뤄졌습니다. TIA는 애프터마켓대학재단(UAF)과 함께 장학사업을 운영하며, 2026년에는 17명에게 1인당 2,500달러, 모두 4만 2,500달러를 지급했습니다. 대상 분야는 자동차 정비기술, 디젤·중장비, 엔지니어링 등이며 상용타이어 분야 경력을 강조합니다. 밥 서머렐 타이어도 2,500달러를 보탰습니다.",
+    "p": "2026년 장학금은 TIA와 브리지스톤 아메리카스, 한국타이어, 금호타이어, 미쉐린 북미, 닛토(Nitto), 토요(Toyo), VIP타이어&서비스, 요코하마타이어가 함께 출연했습니다. 타이어·정비 인력 부족이 업계 공통 과제로 부상한 가운데, 상용타이어 유통·서비스 기업이 직접 인력 파이프라인에 투자하는 사례입니다."
   },
   {
     "c": "car",
@@ -959,13 +981,13 @@
   {
     "c": "tire",
     "o": "GreatWater 360 Auto Care Acquires 7 Shops in Less Than a Month",
-    "h": "GreatWater 360 Auto Care Acquires 7 Shops in Less Than a Month",
+    "h": "그레이트워터, 오클라호마 진출 포함 한 달 만에 7개점 인수…11개 주·180개점 넘어",
     "url": "https://s19532.pcdn.co/greatwater-360-auto-care-acquires-7-shops/",
     "src": "Tire Review",
     "r": "global",
     "ts": "2026-12-24T01:59",
-    "s": "GreatWater 360 Auto Care has acquired seven shops in less than a month.",
-    "p": "Rapid consolidation among service chains shows how tire and auto repair groups are scaling up, which can shift how independent shops buy tires."
+    "s": "미국 자동차정비·타이어 체인 그레이트워터 360 오토케어(GreatWater 360 Auto Care)가 12월 23일 오클라호마주에 첫 진출하며 3개 정비소(원웨이 오토모티브, 브룩우드 오토모티브, 마이크 오토모티브 다이어그노스틱스&리페어)를 인수했다고 밝혔습니다. 이번 달에만 일리노이·미시간 4개점을 더해 한 달 안에 7개점을 늘렸고, 진출 주는 11개 주로 늘었습니다.",
+    "p": "그레이트워터는 사모펀드 킨더훅 인더스트리스(Kinderhook Industries)가 지원하는 플랫폼으로 180개 넘는 정비소를 운영합니다. 마이 미채닉(타이어 교체·회전·밸런싱·점검)과 알링턴 퍼포먼스 센터(도매 직접 타이어 가격) 등 타이어 서비스 비중도 커지고 있습니다. 오클라호마 진출은 중서부 거점과 텍사스 시장을 잇는 연결 고리로, 독립 정비소 롤업이 타이어 구매·유통 구조에 미치는 영향이 커지고 있습니다."
   },
   {
     "c": "tire",
@@ -1151,7 +1173,7 @@
     "src": "Modern Tire Dealer",
     "r": "global",
     "ts": "2026-12-23T06:17",
-    "s": "요코하마 고무가 멕시코 살티요의 승용차 타이어 공장을 2027년 1분기부터 본격 가동합니다(연산 500만 개, 2027년 약 150만 개 생산 예상). 인접한 오프하이웨이(OHT) 타이어 공장은 2028년 2분기 생산 개시를 목표로 건설 중입니다. 별도로 12월 22일 인도 비샤카파트남 공장에 약 1억 500만 달러(약 1,050억 루피)를 투자해 연산 170만 개 승용차 타이어 라인을 추가, 현지 승용차 생산능력을 340만 개로 두 배로 늘려 2028년 3분기 가동을 목표로 합니다. 인도 전체 승용차 타이어 생산능력은 450만 개에서 620만 개로 커지며, 일부 물량은 유럽을 포함한 수출용으로 돌립니다.",
+    "s": "요코하마 고무가 멕시코 살티요의 승용차 타이어 공장을 2027년 1분기부터 본격 가동합니다(연산 500만 개, 2027년 약 150만 개 생산 예상). 인접한 오프하이웨이(OHT) 타이어 공장은 2028년 2분기 생산 개시를 목표로 건설 중입니다. 별도로 12월 22일 인도 비샤카파트남 공장에 약 1억 500만 달러(약 100억 루피, 1,000크로르)를 투자해 연산 170만 개 승용차 타이어 라인을 추가, 현지 승용차 생산능력을 340만 개로 두 배로 늘려 2028년 3분기 가동을 목표로 합니다. 인도 전체 승용차 타이어 생산능력은 450만 개에서 620만 개로 커지며, 일부 물량은 유럽을 포함한 수출용으로 돌립니다.",
     "p": "미국 살렘 공장을 닫고 멕시코·인도 저비용 거점으로 생산을 옮기는 요코하마의 중기전략(YX2029)이 구체화되는 단계입니다. 원가 절감과 함께 유럽 수출까지 겨냥하는 만큼 북미·유럽 시장의 가격 경쟁과 현지 공급망 재편에 영향을 줄 수 있습니다."
   },
   {
