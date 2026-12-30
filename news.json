@@ -1,5 +1,16 @@
 [
   {
+    "c": "car",
+    "o": "Japan automakers set to sell more cars in India than China for 1st time",
+    "h": "일본차, 올해 인도 판매가 사상 처음 중국 추월…중국 26%↓ 250만 대, 인도 13%↑ 260만 대",
+    "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-set-to-sell-more-cars-in-india-than-china-for-1st-time",
+    "src": "Nikkei Asia",
+    "r": "global",
+    "ts": "2026-12-30T07:34",
+    "s": "니혼게이자이신문이 미국 조사업체 모빌리티 글로벌의 데이터를 집계한 결과, 2026년 일본 승용차 업체의 인도 판매가 전년보다 13% 늘어난 약 260만 대로, 26% 줄어든 중국(약 250만 대)을 처음으로 앞설 전망입니다. 2025년에는 중국 340만 대, 인도 230만 대였습니다. 인도는 스즈키(마루티 스즈키)가 시장 1위로 견인하며 내연기관·하이브리드 수요가 받쳐주는 반면, 중국 판매는 2008년(약 200만 대) 이후 17년 만에 가장 낮은 수준으로 떨어집니다. 중국은 25년 만에 일본차 판매 상위 3개 시장에서 밀려납니다.",
+    "p": "일본차 세계 판매는 2% 줄어든 약 2,300만 대로 2018년 정점(약 2,800만 대)보다 20% 적습니다. 미국 620만 대(+3%), 일본 420만 대(보합), 인도 260만 대(+13%) 순이며 이 3개국이 전체의 56%를 차지합니다. 중국은 11월 승용차 소매판매 가운데 신에너지차(NEV) 비중이 사상 처음 70%를 넘어 72.6%를 기록(중국승용차협회·CPCA)하며 일본차의 강점인 가솔린차 수요가 급감했습니다. 전동화 지연이 장기 경쟁력의 과제로 지목됩니다."
+  },
+  {
     "c": "part",
     "o": "로봇 관절 만드는 車 부품사, 휴머노이드 얼굴 만드는 디스플레이 업체… CES 2027 달구는 ‘피지컬 AI’ 수주전",
     "h": "로봇 관절 만드는 車 부품사, 휴머노이드 얼굴 만드는 디스플레이 업체… CES 2027 달구는 ‘피지컬 AI’ 수주전",
@@ -33,6 +44,17 @@
     "p": "노동부의 직권조사 여부와 회사의 징계 결과가 조직문화와 인력 운영에 어떤 영향을 줄지, 타이어 업계의 노사·조직 이슈 흐름을 함께 지켜볼 만합니다."
   },
   {
+    "c": "car",
+    "o": "Hyundai and Kia to pay $80 million to settle claims they were slow to recall fire-prone engines",
+    "h": "현대·기아, 美 50개 주·DC와 8,000만 달러 합의…엔진 화재 위험 9차례 리콜 250만 대",
+    "url": "https://apnews.com/article/hyundai-kia-settlement-engine-fire-states-c518e8dce3fd6d740a19d710640e4562",
+    "src": "AP",
+    "r": "global",
+    "ts": "2026-12-30T05:42",
+    "s": "미국 50개 주와 워싱턴DC의 검찰총장 등 51명이 12월 29일 현대차·기아와 엔진 결함·화재 위험 관련 8,000만 달러(약 1,150억 원) 합의에 도달했다고 발표했습니다. 2015~2021년 9차례 리콜로 250만 대 이상이 대상이 된 4기통 GDI·MPI 엔진(커넥팅로드 베어링 결함·제조 불량) 관련으로, 현대차는 2012년, 기아는 2013년부터 문제를 인지했으나 현대차는 2015년, 기아는 2017년에야 첫 리콜을 했다고 검찰총장들은 지적했습니다. 합의 조건은 보증수리 심사 때 정비 이력서 요구에 앞서 엔진 점검·필요 시 분해(티어다운)를 하도록 하고, 녹센서감지시스템(KSDS) 미설치만을 이유로 보증 청구를 거부하지 못하게 하며, 주정부에 8,000만 달러를 지급하고, 품질관리 개선과 익명 제보 절차를 마련하는 것입니다.",
+    "p": "현대차·기아는 혐의를 부인하며 위법·책임을 인정하지 않는다고 밝혔으나, 대상 차주에게는 엔진 보증 연장과 일부 자비 수리비 환급을 제공하고 수개월 안에 우편으로 안내합니다. 현대차는 영향 차량이 2011~2017년식이라고 밝혔습니다. 각 주 배분액은 달라 워싱턴주 약 220만 달러, 매사추세츠 약 134만 달러 등입니다. 대규모 리콜 이력이 있는 차량의 잔존가치·보증 리스크와 완성차 품질비용을 다시 보게 하는 합의입니다."
+  },
+  {
     "c": "part",
     "o": "아틀라스 관절 이어 로봇 손까지…현대모비스, 연 2조 R&D로 미래 승부수",
     "h": "아틀라스 관절 이어 로봇 손까지…현대모비스, 연 2조 R&D로 미래 승부수",
@@ -57,24 +79,24 @@
   {
     "c": "tire",
     "o": "Pirelli Elect Has 1,000 Fitments",
-    "h": "Pirelli Elect Has 1,000 Fitments",
+    "h": "피렐리, EV 전용 기술 '일렉트' 인증 1,000개 돌파…2년여 만에 500개 추가",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNjUxNWJ0ZHRCaDhMTG1ZV2xiUTVEV1hRTzFpbnRJLUQ5MXhSWG96amlTbUZIUGVtNVhpc0sxcDlDOFllMUczbXVNZWgtcFBoVzNkMFhEaWE4b0FOUG1fdm80VUVMT3A0OGNXdDhmODlvdVRwbFZES2xYQVRZUVVJNkpfbW0zcmlnV2tzWWJJZmtFdw?oc=5",
     "src": "Modern Tire Dealer",
     "r": "global",
     "ts": "2026-12-30T04:50",
-    "s": "Pirelli says its Elect tire line has reached 1,000 fitments.",
-    "p": "The milestone suggests EV-focused tire demand is broadening, which could support premium tire makers' OE and replacement mix as electrification spreads."
+    "s": "피렐리가 12월 28일(밀라노) 2026년을 마치며 전기차·플러그인 하이브리드 전용 타이어 기술 '피렐리 일렉트(Elect)'의 인증(호몰로게이션)이 1,000개에 달했다고 발표했습니다. 2019년 출시 뒤 5년 동안 첫 500개를 확보했고, 다시 2년여 만에 나머지 500개를 추가했습니다. 인증 1,000개 가운데 150개 이상은 겨울용 타이어입니다.",
+    "p": "최근 인증은 롤스로이스 스펙터(P Zero Elect), BMW iX3(신형 노이에 클라세 플랫폼, 2개 사이즈), 포르쉐 카이엔 일렉트릭(6개 사이즈, 전부 가상 환경에서 개발), 메르세데스-AMG GT SUV, 샤오미 SU7·SU7 울트라, AITO·지커 등입니다. 일렉트는 단일 제품군이 아니라 서머·윈터·올시즌 전 제품군에 적용하는 기술로, 주행거리 최대 10% 향상, 실내 소음 최대 20% 감소, 마모 최대 20% 개선을 내세웁니다. 모던타이어딜러가 12월 29일 보도했으며 원 발표는 12월 28일입니다."
   },
   {
     "c": "tire",
     "o": "How Hankook’s Motorsports Experience Influences Its Dynapro Tires",
-    "h": "How Hankook’s Motorsports Experience Influences Its Dynapro Tires",
+    "h": "한국타이어, WRC 경험을 소비자용 '다이나프로'에 접목…AT2 Xtreme·XT·MT2·HT2 라인업",
     "url": "https://s19532.pcdn.co/hankook-dynapro-tire-technology/",
     "src": "Tire Review",
     "r": "global",
     "ts": "2026-12-30T04:49",
-    "s": "The article looks at how Hankook Tire's motorsports experience has shaped the development of its Dynapro tire line.",
-    "p": "Linking racing experience to product development is part of Hankook's brand strategy, and its SUV and light-truck tire lineup is one to watch in a competitive replacement market."
+    "s": "한국타이어USA가 타이어리뷰에 기고한 12월 29일자 기사에서 WRC 랠리에서 쌓은 경험이 소비자용 다이나프로 라인업 개발에 어떻게 반영됐는지 소개했습니다. 다이나프로 AT2 Xtreme은 험로 주행성과 일상 승차감을 겸비한 올터레인으로 스노우 등급과 최대 7만 마일 트레드웨어 보증을 제공하고, 다이나프로 XT는 넓은 사이드 러그와 지그재그 홈으로 진흙·눈 배출에 강한 러기드 타이어입니다.",
+    "p": "다이나프로 MT2는 킹 오브 더 해머스 같은 오프로드 레이스에서 검증된 스톤 이젝터·보강 사이드월을 갖췄고, 다이나프로 HT2는 온로드 내구성과 연중 승차감에 초점을 맞췄습니다. 한국타이어는 2026 SEMA 쇼에서 WRC 경기용 타이어와 다이나프로 라인업을 나란히 전시하며 모터스포츠 기술이 SUV·픽업 교체 타이어 시장의 브랜드 경쟁력으로 이어진다는 점을 강조했습니다."
   },
   {
     "c": "part",
@@ -123,13 +145,13 @@
   {
     "c": "tire",
     "o": "한국타이어, WRC 12라운드 ‘칠레 랠리’에 레이싱 타이어 독점 공급",
-    "h": "한국타이어, WRC 12라운드 ‘칠레 랠리’에 레이싱 타이어 독점 공급",
+    "h": "한국타이어, WRC 12라운드 칠레 랠리 '다이나프로 R213' 독점 공급…16개 스테이지 311km 그라벨",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93Vks0VjhLZnN3YnVHX1pzR01hZnVnMHR5SHpkcjk1Z3J0UlhLb2xEWTFPWWpuWlljY3dmNnZxTzdrdHR6dkIxN2xLYmdwdDEyeU1ybFdkN3VsSUZqMUwyWlNuMEhRUnlySl9qNmVMWjBydw?oc=5",
     "src": "다나와 자동차",
     "r": "kr",
     "ts": "2026-12-30T01:36",
-    "s": "한국타이어가 세계랠리선수권대회(WRC) 12라운드 '칠레 랠리'에 레이싱 타이어를 독점 공급한다는 소식입니다.",
-    "p": "모터스포츠 타이어 공급은 고성능 타이어 기술력과 브랜드를 알리는 접점으로, 랠리 무대에서의 성과가 프리미엄·교체 시장 인지도로 이어질 수 있을지 관심을 둘 만합니다."
+    "s": "한국타이어가 FIA 세계랠리선수권(WRC) 12라운드 'WRC 랄리 칠레 비오비오'에 전용 랠리 타이어 다이나프로 R213을 독점 공급했다고 밝혔습니다(한국타이어 발표 9월 10일·14일, 국내 매체 12월 30일 보도). 대회는 9월 10~13일 칠레 콘셉시온 일대에서 16개 스테이지, 경기 구간 311.18km로 열렸으며 화산재가 섞인 단단한 그라벨과 급커브가 이어졌습니다. 하드·소프트 두 컴파운드가 제공됐고 등급별로 최대 30~36개 타이어가 배정됐습니다.",
+    "p": "이 대회에서 토요타 가주 레이싱의 올리버 솔베르그가 시즌 두 번째 우승을 차지했고, 토요타는 2021년 이후 6년 연속이자 통산 10번째 제조사 우승을 확정했습니다. 한국타이어는 WRC 공식 독점 타이어 공급사로서 랠리 무대 기술을 소비자용 다이나프로 라인업에 연결하고 있습니다(타이어리뷰 12월 29일자 다이나프로 기술 기사 참고)."
   },
   {
     "c": "ev",
@@ -145,13 +167,13 @@
   {
     "c": "tire",
     "o": "Continental Concept Tire Helps Volkswagen Set EV Efficiency Record",
-    "h": "Continental Concept Tire Helps Volkswagen Set EV Efficiency Record",
+    "h": "콘티넨탈 컨셉트 타이어, 폭스바겐 '미션 이피션시' EV 효율 세계기록 견인…100km당 7.51kWh",
     "url": "https://www.tirereview.com/continental-concept-tire-volkswagen-ev-efficiency-record/",
     "src": "Tire Review",
     "r": "global",
     "ts": "2026-12-30T01:00",
-    "s": "Continental says its concept tire helped Volkswagen set an EV efficiency record.",
-    "p": "The project highlights how tire makers are using EV-focused technology to win OE partnerships, a competition that could shape future fitment shares."
+    "s": "콘티넨탈이 폭스바겐 전기 콘셉트카 '미션 이피션시(Mission Efficiency)'의 세계 기록에 맞춤형 컨셉트 타이어를 공급했다고 밝혔습니다(콘티넨탈 발표 10월 15일, 타이어리뷰 12월 29일 보도). 차량은 독일 볼프스부르크에서 오스트리아 빈까지 1,278.36km를 실제 도로에서 주행하며 100km당 7.51kWh(충전 손실 포함), 6.89kWh(충전 손실 제외)를 기록했고 충전은 한 차례만 했으며 도착 시 164km의 주행거리가 남았습니다. 기록은 8월 24일 독일 기록인증기관 RID가 공식 인증했습니다.",
+    "p": "컨셉트 타이어는 양산 제품 에코콘택트 7을 기반으로 회전저항 4.9kg/t을 달성해 EU 타이어 라벨 최고 등급(A) 기준보다 약 25% 낮습니다. 전기차 추진 에너지의 약 20%가 타이어 회전저항을 이겨내는 데 쓰이는 만큼, 배터리를 키우지 않고 주행거리를 늘리는 수단으로 저회전저항 타이어 기술이 주목받고 있습니다. 콘티넨탈은 부위별로 경화 온도를 달리하는 가류 공정과 소음을 상쇄하는 트레드 블록 설계도 적용했습니다."
   },
   {
     "c": "ev",
@@ -350,6 +372,17 @@
     "ts": "2026-12-29T00:34",
     "s": "기술보증기금과 현대차·기아가 협력사에 모두 1000억원 규모의 협약보증을 지원하며, 업체당 최대 40억원의 운전자금을 지원한다고 합니다.",
     "p": "완성차 협력사의 자금 조달 부담을 덜어주는 조치로, 국내 부품사들의 투자·운영 여력에 도움이 될 수 있는지 지켜볼 만합니다."
+  },
+  {
+    "c": "tire",
+    "o": "Goodyear Showcases Ultra-High Performance with Eagle F1 Tires and Frankie Muniz Revving up Excitement at the Goodyear Cotton Bowl Classic",
+    "h": "굿이어, 91회 코튼볼 클래식서 Eagle F1 앞세워 UHP 마케팅…프랭키 무니즈 코인토스·팬체험 운영",
+    "url": "https://news.goodyear.com/2026-12-29-Goodyear-Showcases-Ultra-High-Performance-with-Eagle-F1-Tires-and-Frankie-Muniz-Revving-up-Excitement-at-the-Goodyear-Cotton-Bowl-Classic",
+    "src": "Goodyear",
+    "r": "global",
+    "ts": "2026-12-29T00:00",
+    "s": "굿이어가 12월 29일, 새해 1월 1일 텍사스 AT&T 스타디움에서 열리는 2027 대학풋볼 플레이오프 8강전 제91회 굿이어 코튼볼 클래식에서 초고성능(UHP) Eagle 타이어를 전면에 내세운다고 발표했습니다. 배우이자 프로레이서인 프랭키 무니즈가 'Fast Is In Us' 캠페인에 등장한 1965년식 셸비 코브라 427 S/C를 타고 경기 전 필드에 등장해 코인 토스를 진행하고, 차량 전시·레이싱 시뮬레이터·40야드 달리기·가상 굿이어 블림프·타이어 조각품 등 팬 체험을 운영합니다. 양 팀은 굿이어 EQMAX S 상용 타이어를 장착한 버스로 입장합니다.",
+    "p": "굿이어는 2015년부터 코튼볼 타이틀 스폰서를 맡아 온 스포츠 마케팅 자산으로 Eagle UHP 라인업과 올해 5월 시작한 'Fast Is In Us' 캠페인을 알리고 있습니다. 최근 굿이어는 12월 21일 니오 ET5T에 SightLine 타이어 인텔리전스를 적용(본 사이트 12월 22일 보도), 12월 4일 CDP 기후 리더십 A- 등급 2년 연속 획득, 12월 10일 최고기술책임자(CTO) 교체를 발표하는 등 기술·브랜드 소식을 이어가고 있습니다."
   },
   {
     "c": "trade",
