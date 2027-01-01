@@ -46,13 +46,13 @@
   {
     "c": "trade",
     "o": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-    "h": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+    "h": "트럼프, '커넥티드 비히클 보안법' 서명…中 연계 차량 美 시장서 최소 2042년까지 금지",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
     "src": "AP",
     "r": "global",
     "ts": "2027-01-01T02:28",
-    "s": "트럼프 대통령이 최소 15년간 미국 내 중국산 자동차 판매를 금지하는 법안에 서명했으며, 이는 미국 완성차에 유리하게 작용한다.",
-    "p": "미국 시장에서 중국산 자동차의 진입이 법으로 막히면서 글로벌 완성차 경쟁 구도와 부품 조달이 재편될 수 있습니다."
+    "s": "트럼프 미국 대통령이 12월 30일(현지시간) 중국·러시아·이란·북한과 연계된 차량과 관련 소프트웨어·하드웨어의 미국 내 수입·제조·판매를 금지하는 '커넥티드 비히클 보안법(Connected Vehicle Security Act of 2026)'에 서명했습니다. 양당 지지로 12월 17일 의회를 통과한 이 법은 차량·소프트웨어 금지 조항이 2027년 1월 1일부터, 커넥티드카 하드웨어 규제가 2030년 1월 1일부터 적용됩니다. 금지는 시행 15년 뒤(최소 2042년) 종료되지만 상무부가 5년 단위로 연장할 수 있어 사실상 무기한 유지가 가능하며, 중국산 대형 트럭·버스에 대한 금지도 2032년까지 연장됐습니다.",
+    "p": "중국 외교부 마오닝 대변인은 12월 31일 이 조치를 '보호주의적 조치'라며 강하게 반발했습니다. 미국은 이미 고율 관세로 중국산 차량의 진입을 사실상 막고 있어, 현대·기아차 등 한국계와 일본계 완성차에는 반사이익이 기대되는 반면 중국 연계 부품·소프트웨어에 의존하는 공급망은 영향을 지켜봐야 합니다. 원 보도는 AP이며 백악관 발표, 법안 원문(H.R.8730), BBC·로이터 보도로 확인했습니다."
   },
   {
     "c": "ev",
@@ -603,6 +603,17 @@
     "ts": "2026-12-29T23:30",
     "s": "Atturo has updated its tire warranty coverage.",
     "p": "Warranty terms remain a competitive lever for value brands in the replacement tire segment."
+  },
+  {
+    "c": "car",
+    "o": "In a first, top Asian automakers set to outsell Detroit's Big Three in U.S.",
+    "h": "사상 첫 美 신차 판매 역전…도요타·혼다·현대차, GM·포드·스텔란티스 '빅3' 추월 전망",
+    "url": "https://www.coxautoinc.com/press-releases/q4-september-2026-cox-automotive-new-vehicle-sales-forecast-press-release/",
+    "src": "Cox Automotive",
+    "r": "global",
+    "ts": "2026-12-29T19:00",
+    "s": "미국 신차 시장에서 도요타·혼다·현대차그룹(기아·제네시스 포함)이 2026년 GM·포드·스텔란티스 '빅3'의 합산 판매를 사상 처음으로 앞설 전망입니다. 콕스 오토모티브가 12월 16일 내놓은 연간 전망에서 아시아 3사는 594만 6,183대, 디트로이트 3사는 593만 5,003대로 약 1만 1,180대 차이입니다. 2025년에는 빅3가 약 49만 6,600대 앞섰으며, 워싱턴포스트가 12월 29일 이 내용을 보도했습니다.",
+    "p": "콕스 전망 기준 GM 267만 4,295대(-5.9%), 도요타 253만 9,167대(+0.8%), 포드 203만 3,719대(-7.3%), 현대차그룹 190만 2,374대(+3.6%), 혼다 150만 4,642대(+5.2%), 스텔란티스 122만 6,989대(-1.6%) 순입니다. 빅3 합산 점유율은 약 37%로 켈리블루북 집계상 최저 수준으로 내려가고, 미국 전체 신차 판매도 1,610만 대(-1.6%)로 2022년 이후 첫 감소가 될 전망입니다. 하이브리드와 3만 달러 이하 저가 모델을 앞세운 아시아 3사와 달리 빅3는 픽업·대형 SUV에 집중한 결과로 분석됩니다. 수치는 전망치이며 최종 실적은 1월 초 각사 발표로 확정됩니다."
   },
   {
     "c": "part",
