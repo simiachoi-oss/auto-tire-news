@@ -29,8 +29,8 @@
     "src": "VOA 한국어 홈페이지",
     "r": "kr",
     "ts": "2027-01-02T01:23",
-    "s": "도널드 트럼프 미국 대통령이 미국 내 자동차 생산시설을 신설하거나 증설하는 기업에 수입 자동차와 엔진 관세를 10%로 낮춰주는 포고문에 서명했다. 조지아주 공장 증설을 추진 중인 현대차그룹도 관세 부담을 덜 가능성이 있지만, 기존 투자 계획이 신규 투자 요건을 충족할지가 관건이다.",
-    "p": "미국 현지 생산 확대 여부가 대미 수출 완성차와 부품·타이어의 관세 부담을 가르는 변수로 떠오를 수 있습니다."
+    "s": "도널드 트럼프 미국 대통령이 12월 31일(현지시간) 미국 내 자동차·자동차 엔진 생산능력을 순증(純增)하는 기업에 수입 관세를 낮춰주는 포고문에 서명했습니다. 상무부 심의를 통과한 증설 계획에는 순증 생산능력에 상응하는 물량을 수입자동차·엔진 관세와 232조 관세를 모두 포함한 10% 단일 세율로 들여올 수 있게 하고, USMCA 특혜 요건을 충족하는 승용차는 비미국산 함량에 20%를 적용합니다. 참여 기업은 2027년 12월 31일까지 착공(또는 착공 확약)하고 미국산 핵심 부품 조달 확대와 기존 미국 생산능력 유지·가동률 불하락을 약속해야 합니다. 조지아주 공장 증설을 추진 중인 현대차그룹도 요건을 충족하면 혜택을 받을 수 있지만, 상무부가 아직 제도를 만들지 않아 당장 적용되지는 않습니다.",
+    "p": "미국 현지 생산 확대와 고용·부품 조달 약속 여부가 대미 수출 완성차와 부품·타이어의 관세 부담을 가르는 변수로 떠오르고 있습니다. 원 보도는 VOA 한국어·AFP이며 백악관 포고문과 팩트시트로 확인했습니다."
   },
   {
     "c": "ev",
@@ -55,6 +55,17 @@
     "p": "As automakers and tire makers face tighter supply-chain emissions reporting, independently verified carbon footprint data may become a factor in material sourcing decisions."
   },
   {
+    "c": "tire",
+    "o": "Michelin discloses cybersecurity incident affecting part of its IT systems",
+    "h": "미쉐린, 정보시스템 일부가 사이버 공격…격리·보호 조치에 고객 서비스 지연 우려",
+    "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
+    "src": "Michelin",
+    "r": "global",
+    "ts": "2027-01-01T23:15",
+    "s": "미쉐린이 1월 1일(현지시간) 정보시스템 일부가 사이버 공격을 받았다고 공시했습니다. 회사는 사고를 인지하자마자 관련 시스템을 격리하고 보호 조치를 시행했으며, 이 조치로 일부 환경과 애플리케이션에 장애가 생겨 고객 서비스에 영향을 줄 수 있다고 밝혔습니다. AFP에 따르면 사고는 12월 27일 늦은 밤 처음 탐지됐습니다.",
+    "p": "미쉐린은 랜섬웨어 여부, 데이터 유출, 원인, 영향을 받은 국가·공장 범위를 아직 밝히지 않았고 정상화 시점도 제시하지 않았습니다. 타이어 제조·유통·주문 시스템이 디지털 연결에 의존하는 만큼 제조사 IT 보안이 공급망 리스크로 떠오르고 있습니다."
+  },
+  {
     "c": "ev",
     "o": "BYD마저 제동…판매 성장 6년 만에 최저",
     "h": "BYD마저 제동…판매 성장 6년 만에 최저",
@@ -68,13 +79,13 @@
   {
     "c": "trade",
     "o": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-    "h": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+    "h": "트럼프, 캐나다산 자동차·부품 관세 25%→35% 인상…USMCA 적용분은 '비미국산 함량'에만",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
     "src": "AP",
     "r": "global",
     "ts": "2027-01-01T21:18",
-    "s": "President Trump raised tariffs on passenger cars and auto parts imported from Canada to 35% from 25%. Trump had threatened a 50% duty from January 1 unless a broader trade agreement was reached, but little progress was made in December talks.",
-    "p": "Higher duties on Canadian vehicles and parts could add cost pressure across the deeply integrated North American auto supply chain, with possible knock-on effects for parts and tire suppliers."
+    "s": "트럼프 미국 대통령이 12월 31일(현지시간) 캐나다산 승용차와 자동차 부품 관세를 25%에서 35%로 올리는 포고문에 서명했습니다. 당초 예고했던 50% 인상에는 못 미쳤고, 대형 트럭과 철강은 이번 조치에서 빠졌습니다. 백악관에 따르면 USMCA(미국·멕시코·캐나다 협정) 특혜 요건을 충족하는 캐나다산 승용차와 핵심 부품은 차량·부품에 든 '미국산이 아닌 부분'의 가치에만 35%가 부과됩니다. 새 관세는 연방관보(Federal Register) 공고 뒤 발효되며 공고 시점은 아직 정해지지 않았습니다.",
+    "p": "캐나다 마크 카니 총리는 이 조치가 '전혀 정당하지 않으며 USMCA 의무를 직접 위반한다'며 시행 시 '적절한 조치'를 취하겠다고 반발했습니다. 캐나다산 차량·부품에 이미 25% 관세가 붙어 현지 공장 감축·감원이 이어지는 가운데, 북미 공급망에 부품·타이어까지 파급이 예상됩니다. 같은 날 트럼프 대통령은 미국 내 생산시설 신·증설 기업에 관세를 10%로 낮춰주는 별도 포고문에도 서명했습니다. 원 보도는 AP·AFP·가디언이며 백악관 팩트시트와 포고문으로 확인했습니다."
   },
   {
     "c": "tire",
@@ -112,13 +123,13 @@
   {
     "c": "car",
     "o": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks",
-    "h": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks",
+    "h": "BMW·토요타·메르세데스, 中서 90만 대 이상 리콜…화재·동력 상실·제동 위험",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5",
     "src": "Reuters",
     "r": "global",
     "ts": "2027-01-01T02:41",
-    "s": "BMW, 토요타, 메르세데스-벤츠가 중국에서 안전 위험을 이유로 90만 대 이상의 차량을 리콜할 예정이다.",
-    "p": "중국 내 대규모 리콜은 현지 품질 규제 강화와 글로벌 브랜드의 안전 대응 부담을 보여줍니다."
+    "s": "중국 시장감독총국(SAMR)이 12월 31일 BMW·도요타·메르세데스-벤츠 차량 90만 대 이상에 대한 리콜 계획을 발표했습니다. BMW는 2011년 1월~2019년 5월 생산 3·5·X시리즈 등 68만7,952대(화성공장 49만9,555대, 수입 18만8,397대)를 2027년 6월 30일부터 리콜해 전동 냉각수펌프 커넥터의 단락·화재 위험을 막습니다. FAW도요타는 bZ3 전기차 8만8,896대(경적 불량)와 5만7,959대(모터 배선 부식으로 주행 중 동력 상실)를 즉시 리콜하고, 메르세데스-벤츠는 수입 S클래스 8만4,331대를 2027년 2월 24일부터 앞 브레이크 호스 균열 때문에 리콜합니다.",
+    "p": "다섯 건을 단순 합산하면 91만9,138대지만 도요타 두 건의 생산 기간이 겹쳐 실제 대상 차량은 이보다 적을 수 있습니다. 대규모 리콜은 중국 내 품질·안전 규제 집행이 강화되는 가운데 글로벌 브랜드의 위험 점검 부담이 커지고 있음을 보여줍니다. 원 보도는 로이터·RTT뉴스이며 SAMR 공고로 확인했습니다."
   },
   {
     "c": "trade",
@@ -251,6 +262,17 @@
     "ts": "2026-12-31T13:20",
     "s": "트럼프 대통령이 한국 자동차 관세를 25%로 인상하겠다는 방침을 밝히며 국회의 무역합의 비준을 문제 삼았다.",
     "p": "대미 관세율이 다시 높아질 경우 국내 완성차와 부품·타이어의 미국 수출 채산성에 직접 영향을 줄 수 있습니다."
+  },
+  {
+    "c": "tire",
+    "o": "EU deforestation rule takes effect; Korean tire makers say natural rubber origin data secured",
+    "h": "EU 산림전용방지규정(EUDR) 발효…한국 타이어 3사, 천연고무 산지 이력 확보로 유럽 수출 대응",
+    "url": "https://www.newstree.kr/article/view/ntr202612310004",
+    "src": "뉴스트리",
+    "r": "kr",
+    "ts": "2026-12-31T12:09",
+    "s": "EU의 산림전용방지규정(EUDR)이 2년 유예 끝에 12월 30일(현지시간) 대기업·중견기업부터 시행됐습니다. 숲을 없앤 땅에서 생산한 고무·팜유·커피 등 7개 원자재와 이를 쓴 제품은 생산지 위치정보와 실사확인서(DDS)를 갖추지 못하면 EU에 팔 수 없고, 위반 시 EU 매출의 최대 4%까지 과징금이 부과됩니다. 2026년 3분기 기준 유럽 매출 비중이 한국타이어 약 45%, 넥센타이어 약 43%, 금호타이어 약 30%인 국내 3사는 금호·넥센이 수출 제품 천연고무 산지 위치정보를 100% 확보했고, 한국타이어도 유럽 판매분에는 추적을 마친 고무만 쓴다고 밝혔습니다.",
+    "p": "천연고무는 대부분 영세 농가에서 여러 유통 단계를 거쳐 공급돼 산지 추적이 어려운 만큼, EUDR은 유럽 비중이 높은 타이어 업체의 공급망 관리 부담을 키웁니다. 소기업·영세기업에는 2027년 6월 30일부터 적용됩니다."
   },
   {
     "c": "trade",
@@ -460,6 +482,17 @@
     "ts": "2026-12-30T15:09",
     "s": "금호타이어가 관세와 원가 부담에 영업이익이 29% 급감했고, 1,000억 원대 보험금이 본업 부진을 가렸다는 분석이 나왔다.",
     "p": "관세·원가 압박 속에서 일회성 수익을 뺀 수익성을 어떻게 방어할지가 관전 포인트입니다."
+  },
+  {
+    "c": "tire",
+    "o": "Daishin keeps Buy on Kumho Tire, flags Gwangju plant site near Honam semiconductor cluster",
+    "h": "대신증권 \"금호타이어 광주공장 부지, 호남 반도체 클러스터 수혜 기대\"…목표가 8,000원 유지",
+    "url": "https://www.yna.co.kr/view/AKR20261230024600008",
+    "src": "연합뉴스",
+    "r": "kr",
+    "ts": "2026-12-30T08:29",
+    "s": "대신증권이 12월 30일 금호타이어에 대해 투자의견 '매수'와 목표주가 8,000원을 유지했습니다. 김귀연 연구원은 2027년 1월 7일 예정된 호남권 반도체 클러스터 입주 협약식을 계기로 주가 모멘텀이 살아날 수 있다며, 클러스터 예정지에서 2km 이내에 있는 12만5,000평 규모 광주공장 부지가 함평 신공장 건설에 맞춰 매각되면 재무구조 개선과 투자 부담 완화가 가능하다고 분석했습니다. 과거 컨설팅·회계법인 평가액은 1조원 이상입니다.",
+    "p": "다만 부지 매각은 확정되지 않았고, 2026년 4분기 영업이익은 전년 대비 29.3% 감소한 1,029억원으로 시장 전망치(1,189억원)를 밑돌 것으로 추정됐습니다. 유럽의 중국산 타이어 관세(약 130억원 부담)와 천연고무 등 원가 상승이 수익성을 압박하는 가운데 예상 부채비율 141%, 순차입금 1조1,000억원의 재무 부담도 남아 있습니다."
   },
   {
     "c": "car",
@@ -1769,6 +1802,17 @@
     "ts": "2026-12-24T01:53",
     "s": "TBC Wholesale is gearing up for 2027.",
     "p": "How wholesale distributors prepare for the new year can hint at where tire channel inventories and dealer demand are heading."
+  },
+  {
+    "c": "tire",
+    "o": "Michelin to acquire IMPREG Group, expanding polymer composite solutions",
+    "h": "미쉐린, 독일 배관 보수 소재 '임프레그' 인수…타이어 밖 폴리머 복합소재 확장",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3427013/0/en/michelin-to-acquire-impreg-group-continuing-its-growth-in-polymer-composite-solutions.html",
+    "src": "Michelin",
+    "r": "global",
+    "ts": "2026-12-24T01:45",
+    "s": "미쉐린이 12월 23일(현지시간) 독일 기업 임프레그(IMPREG) 그룹 인수 계약을 맺었다고 발표했습니다. 임프레그는 굴착 없이 물·하수관을 보수하는 유리섬유 보강 라이너(경화형 CIPP) 전문 기업으로 직원 약 350명, 독일·미국·중국 4개 공장, 2025년 매출 약 9,000만 유로 규모입니다. 매각자는 FSN 캐피털 V이며 거래 금액은 비공개이고, 전액 보유 현금으로 조달해 2027년 상반기 종결을 목표로 규제 승인을 기다리고 있습니다.",
+    "p": "이번 인수는 타이어 중심인 미쉐린이 폴리머 복합소재·벨트·호스 사업(PCS)을 넓혀 노후 수도망 보수 시장에 진출하는 행보입니다. 타이어 본업을 넘어 소재·인프라 시장으로 다각화하는 움직임이어서 주목됩니다."
   },
   {
     "c": "ev",
